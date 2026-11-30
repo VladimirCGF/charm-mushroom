@@ -1,0 +1,1185 @@
+﻿itemset,tamanho,suporte
+cor do véu = branco,1,0.9753815854258986
+fixação das lamelas = livre,1,0.9741506646971935
+fixação das lamelas = livre + cor do véu = branco,2,0.9731659281142294
+número de anéis = um,1,0.9217134416543574
+fixação das lamelas = livre + número de anéis = um,2,0.8980797636632201
+fixação das lamelas = livre + cor do véu = branco + número de anéis = um,3,0.897095027080256
+espaçamento das lamelas = próximo,1,0.8385032003938946
+espaçamento das lamelas = próximo + cor do véu = branco,2,0.8148695224027572
+fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco,3,0.8126538650910882
+espaçamento das lamelas = próximo + número de anéis = um,2,0.7956671590349581
+fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + número de anéis = um,4,0.7720334810438207
+tamanho das lamelas = largo,1,0.690792712949286
+tamanho das lamelas = largo + cor do véu = branco,2,0.6671590349581487
+fixação das lamelas = livre + tamanho das lamelas = largo + cor do véu = branco,3,0.6649433776464796
+superfície do caule acima do anel = lisa,1,0.637124569177745
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco,3,0.6134908911866076
+tamanho das lamelas = largo + número de anéis = um,2,0.6125061546036435
+superfície do caule abaixo do anel = lisa,1,0.6075824716888233
+fixação das lamelas = livre + tamanho das lamelas = largo + cor do véu = branco + número de anéis = um,4,0.5888724766125062
+manchas (bruises) = não,1,0.5844411619891678
+fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do véu = branco,3,0.5839487936976858
+superfície do caule acima do anel = lisa + número de anéis = um,2,0.5829640571147218
+fixação das lamelas = livre + formato do caule = afinado + cor do véu = branco + número de anéis = um,4,0.5672082717872969
+espaçamento das lamelas = próximo + tamanho das lamelas = largo,2,0.5608074839980305
+manchas (bruises) = não + cor do véu = branco,2,0.5598227474150664
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um,4,0.5593303791235844
+manchas (bruises) = não + fixação das lamelas = livre,2,0.5585918266863614
+manchas (bruises) = não + fixação das lamelas = livre + cor do véu = branco,3,0.5576070901033974
+superfície do caule abaixo do anel = lisa + número de anéis = um,2,0.5534219596258001
+fixação das lamelas = livre + cor do caule acima do anel = branco + cor do véu = branco,3,0.5494830132939439
+espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa,2,0.5445593303791236
+manchas (bruises) = não + número de anéis = um,2,0.5425898572131955
+fixação das lamelas = livre + cor do caule abaixo do anel = branco + cor do véu = branco,3,0.5396356474643033
+espaçamento das lamelas = próximo + tamanho das lamelas = largo + cor do véu = branco,3,0.5371738060068931
+fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + cor do véu = branco,4,0.5349581486952241
+fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,4,0.5297882816346627
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do véu = branco,4,0.5209256523879862
+manchas (bruises) = não + fixação das lamelas = livre + número de anéis = um,3,0.5189561792220581
+classe = comestível,1,0.517971442639094
+espaçamento das lamelas = próximo + tamanho das lamelas = largo + número de anéis = um,3,0.517971442639094
+manchas (bruises) = não + fixação das lamelas = livre + cor do véu = branco + número de anéis = um,4,0.517971442639094
+espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa,2,0.5150172328902018
+superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa,2,0.5115706548498277
+espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + número de anéis = um,3,0.5081240768094535
+população = várias,1,0.49729197439684886
+classe = comestível + fixação das lamelas = livre + cor do véu = branco,3,0.49433776464795665
+fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + cor do véu = branco + número de anéis = um,5,0.49433776464795665
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa + cor do véu = branco,4,0.4913835548990645
+fixação das lamelas = livre + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um,4,0.4894140817331364
+tipo de anel = pendente,1,0.48842934515017233
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco,4,0.4879369768586903
+número de anéis = um + população = várias,2,0.48645987198424423
+fixação das lamelas = livre + cor do véu = branco + população = várias,3,0.4854751354012802
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um,5,0.4844903988183161
+classe = comestível + tamanho das lamelas = largo,2,0.48252092565238797
+classe = venenoso,1,0.48202855736090594
+classe = venenoso + cor do véu = branco,2,0.4810438207779419
+classe = venenoso + fixação das lamelas = livre,2,0.4798129000492368
+fixação das lamelas = livre + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,4,0.4795667159034958
+classe = venenoso + fixação das lamelas = livre + cor do véu = branco,3,0.47882816346627277
+espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa + número de anéis = um,3,0.47858197932053176
+fixação das lamelas = livre + cor do véu = branco + número de anéis = um + população = várias,4,0.47464303298867555
+espaçamento das lamelas = próximo + população = várias,2,0.4736582964057115
+classe = venenoso + fixação das lamelas = livre + número de anéis = um,3,0.4687346134908912
+classe = venenoso + espaçamento das lamelas = próximo + cor do véu = branco,3,0.46824224519940916
+classe = venenoso + fixação das lamelas = livre + cor do véu = branco + número de anéis = um,4,0.46774987690792713
+superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + número de anéis = um,3,0.46627277203348105
+classe = venenoso + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco,4,0.46602658788774004
+fixação das lamelas = livre + raiz do caule = bulbosa + cor do véu = branco,3,0.464795667159035
+fixação das lamelas = livre + cor do véu = branco + tipo de anel = pendente,3,0.464795667159035
+espaçamento das lamelas = próximo + número de anéis = um + população = várias,3,0.46282619399310687
+fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + população = várias,4,0.46184145741014276
+fixação das lamelas = livre + espaçamento das lamelas = próximo + formato do caule = afinado + cor do véu = branco + número de anéis = um,5,0.4608567208271787
+classe = comestível + fixação das lamelas = livre + tamanho das lamelas = largo + cor do véu = branco,4,0.4588872476612506
+classe = venenoso + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + número de anéis = um,5,0.4549483013293944
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,5,0.4549483013293944
+classe = comestível + número de anéis = um,2,0.4529788281634663
+espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa,3,0.4529788281634663
+superfície do caule acima do anel = lisa + tipo de anel = pendente,2,0.45100935499753814
+fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + número de anéis = um + população = várias,5,0.45100935499753814
+formato do chapéu = convexo,1,0.4500246184145741
+fixação das lamelas = livre + raiz do caule = bulbosa + cor do véu = branco + número de anéis = um,4,0.4500246184145741
+classe = comestível + superfície do caule acima do anel = lisa,2,0.448055145248646
+formato do chapéu = convexo + cor do véu = branco,2,0.4441161989167898
+formato do chapéu = convexo + fixação das lamelas = livre + cor do véu = branco,3,0.44337764647956673
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,5,0.4426390940423437
+tamanho das lamelas = largo + superfície do caule acima do anel = lisa,2,0.44214672575086167
+número de anéis = um + tipo de anel = pendente,2,0.4382077794190054
+manchas (bruises) = não + espaçamento das lamelas = próximo,2,0.4357459379615953
+odor = nenhum,1,0.4342688330871492
+fixação das lamelas = livre + espaçamento das lamelas = próximo + raiz do caule = bulbosa + cor do véu = branco,4,0.4342688330871492
+fixação das lamelas = livre + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco,4,0.43328409650418515
+formato do caule = alargado,1,0.4327917282127031
+manchas (bruises) = não + espaçamento das lamelas = próximo + número de anéis = um,3,0.4293451501723289
+classe = comestível + fixação das lamelas = livre + cor do véu = branco + número de anéis = um,4,0.4293451501723289
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco,5,0.4293451501723289
+espaçamento das lamelas = próximo + tipo de anel = pendente,2,0.42836041358936483
+superfície do caule abaixo do anel = lisa + tipo de anel = pendente,2,0.4273756770064008
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco + tipo de anel = pendente,4,0.4273756770064008
+formato do chapéu = convexo + número de anéis = um,2,0.4263909404234367
+classe = comestível + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco,4,0.4244214672575086
+fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + raiz do caule = bulbosa + cor do véu = branco,5,0.4224519940915805
+superfície do caule acima do anel = lisa + número de anéis = um + tipo de anel = pendente,3,0.4204825209256524
+formato do chapéu = convexo + fixação das lamelas = livre + cor do véu = branco + número de anéis = um,4,0.4204825209256524
+classe = comestível + odor = nenhum,2,0.4194977843426883
+fixação das lamelas = livre + espaçamento das lamelas = próximo + raiz do caule = bulbosa + cor do véu = branco + número de anéis = um,5,0.4194977843426883
+classe = comestível + superfície do caule abaixo do anel = lisa,2,0.41851304775972425
+tamanho das lamelas = largo + superfície do caule abaixo do anel = lisa,2,0.41851304775972425
+fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + cor do véu = branco,4,0.41851304775972425
+classe = comestível + tamanho das lamelas = largo + número de anéis = um,3,0.4175283111767602
+espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + número de anéis = um,4,0.41654357459379615
+manchas (bruises) = sim + fixação das lamelas = livre + cor do véu = branco,3,0.4155588380108321
+classe = comestível + tamanho das lamelas = largo + superfície do caule acima do anel = lisa,3,0.4155588380108321
+fixação das lamelas = livre + cor do véu = branco + número de anéis = um + tipo de anel = pendente,4,0.41457410142786805
+espaçamento das lamelas = próximo + número de anéis = um + tipo de anel = pendente,3,0.413589364844904
+manchas (bruises) = não + espaçamento das lamelas = próximo + cor do véu = branco,3,0.4121122599704579
+odor = nenhum + fixação das lamelas = livre,2,0.41063515509601184
+manchas (bruises) = não + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco,4,0.4098966026587888
+odor = nenhum + fixação das lamelas = livre + cor do véu = branco,3,0.4096504185130478
+superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + tipo de anel = pendente,3,0.4096504185130478
+tamanho das lamelas = largo + tipo de anel = pendente,2,0.4086656819300837
+espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + tipo de anel = pendente,3,0.4086656819300837
+formato do caule = alargado + cor do véu = branco,2,0.40817331363860165
+fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + raiz do caule = bulbosa + cor do véu = branco + número de anéis = um,6,0.4076809453471196
+fixação das lamelas = livre + formato do caule = alargado,2,0.4069423929098966
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco,4,0.4066962087641556
+fixação das lamelas = livre + formato do caule = alargado + cor do véu = branco,3,0.40595765632693254
+manchas (bruises) = não + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + número de anéis = um,5,0.4057114721811915
+classe = venenoso + manchas (bruises) = não,2,0.4052191038897095
+odor = nenhum + tamanho das lamelas = largo,2,0.40472673559822747
+fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + tipo de anel = pendente,4,0.40472673559822747
+classe = venenoso + manchas (bruises) = não + cor do véu = branco,3,0.40423436730674545
+fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,4,0.4037419990152634
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco,4,0.4037419990152634
+classe = venenoso + manchas (bruises) = não + fixação das lamelas = livre,3,0.4030034465780404
+classe = comestível + superfície do caule acima do anel = lisa + número de anéis = um,3,0.40275726243229937
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco,4,0.40275726243229937
+classe = venenoso + manchas (bruises) = não + fixação das lamelas = livre + cor do véu = branco,4,0.40201870999507633
+classe = venenoso + manchas (bruises) = não + fixação das lamelas = livre + número de anéis = um,4,0.40078778926637126
+classe = venenoso + manchas (bruises) = não + fixação das lamelas = livre + cor do véu = branco + número de anéis = um,5,0.3998030526834072
+superfície do chapéu = escamosa,1,0.3993106843919252
+superfície do chapéu = escamosa + cor do véu = branco,2,0.3983259478089611
+manchas (bruises) = sim + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco,4,0.39783357951747905
+superfície do chapéu = escamosa + fixação das lamelas = livre,2,0.397095027080256
+superfície do caule abaixo do anel = lisa + número de anéis = um + tipo de anel = pendente,3,0.396848842934515
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,5,0.396848842934515
+superfície do chapéu = escamosa + fixação das lamelas = livre + cor do véu = branco,3,0.39611029049729196
+classe = comestível + odor = nenhum + tamanho das lamelas = largo,3,0.39586410635155095
+classe = comestível + odor = nenhum + fixação das lamelas = livre + cor do véu = branco,4,0.39586410635155095
+espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + número de anéis = um + tipo de anel = pendente,4,0.39586410635155095
+fixação das lamelas = livre + formato do caule = afinado + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,5,0.39586410635155095
+fixação das lamelas = livre + formato do caule = afinado + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um,5,0.39586410635155095
+superfície do chapéu = escamosa + espaçamento das lamelas = próximo + cor do véu = branco,3,0.3948793697685869
+classe = comestível + fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do véu = branco,4,0.3948793697685869
+fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule abaixo do anel = lisa + cor do véu = branco,4,0.3948793697685869
+classe = comestível + fixação das lamelas = livre + tamanho das lamelas = largo + cor do véu = branco + número de anéis = um,5,0.39389463318562284
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,6,0.3929098966026588
+superfície do chapéu = escamosa + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco,4,0.3926637124569178
+classe = venenoso + manchas (bruises) = não + espaçamento das lamelas = próximo + cor do véu = branco,4,0.39241752831117677
+classe = comestível + tamanho das lamelas = largo + superfície do caule abaixo do anel = lisa,3,0.39192516001969474
+manchas (bruises) = sim + fixação das lamelas = livre + cor do véu = branco + tipo de anel = pendente,4,0.39192516001969474
+classe = comestível + fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + cor do véu = branco,5,0.39192516001969474
+classe = venenoso + manchas (bruises) = não + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco,5,0.39020187099950765
+fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + número de anéis = um + tipo de anel = pendente,5,0.38995568685376664
+fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do caule acima do anel = branco + cor do véu = branco,4,0.3889709502708026
+formato do chapéu = plano,1,0.3879862136878385
+classe = comestível + tipo de anel = pendente,2,0.3879862136878385
+tamanho das lamelas = largo + superfície do caule acima do anel = lisa + número de anéis = um,3,0.3879862136878385
+superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + número de anéis = um + tipo de anel = pendente,4,0.3879862136878385
+classe = venenoso + manchas (bruises) = não + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + número de anéis = um,6,0.3879862136878385
+cor do véu = branco + habitat = bosques,2,0.38749384539635645
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,5,0.3860167405219104
+fixação das lamelas = livre + cor do véu = branco + habitat = bosques,3,0.38527818808468733
+espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa + tipo de anel = pendente,3,0.3850320039389463
+fixação das lamelas = livre + tamanho das lamelas = largo + cor do véu = branco + tipo de anel = pendente,4,0.3850320039389463
+fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do caule abaixo do anel = branco + cor do véu = branco,4,0.3850320039389463
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do véu = branco,5,0.3850320039389463
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do véu = branco + tipo de anel = pendente,5,0.3850320039389463
+classe = comestível + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa,3,0.3845396356474643
+fixação das lamelas = livre + cor do véu = branco + número de anéis = um + habitat = bosques,4,0.38207779419005417
+formato do chapéu = plano + cor do véu = branco,2,0.38183161004431315
+formato do chapéu = plano + fixação das lamelas = livre,2,0.3813392417528311
+formato do chapéu = plano + fixação das lamelas = livre + cor do véu = branco,3,0.3810930576070901
+odor = nenhum + fixação das lamelas = livre + tamanho das lamelas = largo + cor do véu = branco,4,0.3810930576070901
+manchas (bruises) = sim + fixação das lamelas = livre + cor do véu = branco + número de anéis = um + tipo de anel = pendente,5,0.379123584441162
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + tipo de anel = pendente,5,0.379123584441162
+classe = comestível + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um,5,0.379123584441162
+fixação das lamelas = livre + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,5,0.379123584441162
+espaçamento das lamelas = próximo + formato do caule = alargado,2,0.3776464795667159
+tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa,3,0.37715411127523385
+espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule acima do anel = lisa,3,0.37715411127523385
+fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco,4,0.37715411127523385
+espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + tipo de anel = pendente,4,0.3761693746922698
+superfície do chapéu = escamosa + fixação das lamelas = livre + número de anéis = um,3,0.37567700640078777
+superfície do chapéu = escamosa + fixação das lamelas = livre + cor do véu = branco + número de anéis = um,4,0.3746922698178237
+manchas (bruises) = sim + fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do véu = branco,4,0.3741999015263417
+fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco,4,0.3741999015263417
+manchas (bruises) = sim + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco + tipo de anel = pendente,5,0.3741999015263417
+espaçamento das lamelas = próximo + tamanho das lamelas = largo + tipo de anel = pendente,3,0.37321516494337764
+classe = comestível + superfície do caule abaixo do anel = lisa + número de anéis = um,3,0.37321516494337764
+fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,5,0.37321516494337764
+espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa + número de anéis = um + tipo de anel = pendente,4,0.3722304283604136
+classe = comestível + odor = nenhum + fixação das lamelas = livre + tamanho das lamelas = largo + cor do véu = branco,5,0.3722304283604136
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,6,0.3722304283604136
+formato do chapéu = plano + número de anéis = um,2,0.37173806006893156
+formato do chapéu = convexo + espaçamento das lamelas = próximo,2,0.37124569177744954
+tamanho das lamelas = largo + superfície do caule acima do anel = lisa + tipo de anel = pendente,3,0.37124569177744954
+superfície do chapéu = escamosa + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + número de anéis = um,5,0.37124569177744954
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + cor do véu = branco,5,0.37124569177744954
+classe = comestível + espaçamento das lamelas = próximo,2,0.3702609551944855
+classe = comestível + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + número de anéis = um,4,0.3702609551944855
+classe = comestível + superfície do caule acima do anel = lisa + tipo de anel = pendente,3,0.3682914820285574
+classe = comestível + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa,3,0.3682914820285574
+classe = comestível + fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule abaixo do anel = lisa + cor do véu = branco,5,0.3682914820285574
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + número de anéis = um + tipo de anel = pendente,6,0.3663220088626292
+formato do chapéu = plano + fixação das lamelas = livre + número de anéis = um,3,0.3658296405711472
+formato do chapéu = plano + fixação das lamelas = livre + cor do véu = branco + número de anéis = um,4,0.3655834564254062
+formato do chapéu = convexo + espaçamento das lamelas = próximo + cor do véu = branco,3,0.36533727227966517
+manchas (bruises) = sim + fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco,5,0.36533727227966517
+formato do chapéu = convexo + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco,4,0.36459871984244213
+classe = comestível + tamanho das lamelas = largo + tipo de anel = pendente,3,0.3643525356967011
+tamanho das lamelas = largo + superfície do caule abaixo do anel = lisa + número de anéis = um,3,0.3643525356967011
+classe = comestível + fixação das lamelas = livre + cor do véu = branco + tipo de anel = pendente,4,0.3643525356967011
+fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um,5,0.3643525356967011
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um,5,0.3643525356967011
+fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um,5,0.3643525356967011
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,6,0.3643525356967011
+espaçamento das lamelas = próximo + cor do véu = branco + habitat = bosques,3,0.3638601674052191
+espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + número de anéis = um + tipo de anel = pendente,5,0.36336779911373707
+fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + habitat = bosques,4,0.36164451009355
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa + cor do véu = branco,5,0.36139832594780896
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,5,0.36139832594780896
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,5,0.36139832594780896
+manchas (bruises) = sim + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,6,0.36139832594780896
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do véu = branco + tipo de anel = pendente,6,0.36139832594780896
+classe = comestível + fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco,5,0.36090595765632694
+odor = nenhum + número de anéis = um,2,0.3604135893648449
+fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,5,0.3604135893648449
+odor = nenhum + superfície do caule acima do anel = lisa,2,0.35942885278188086
+formato do chapéu = convexo + espaçamento das lamelas = próximo + número de anéis = um,3,0.35942885278188086
+classe = comestível + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa,4,0.35942885278188086
+espaçamento das lamelas = próximo + tamanho das lamelas = largo + número de anéis = um + tipo de anel = pendente,4,0.3584441161989168
+fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + número de anéis = um + habitat = bosques,5,0.3584441161989168
+formato do caule = alargado + número de anéis = um,2,0.35450516986706054
+classe = comestível + odor = nenhum + número de anéis = um,3,0.35450516986706054
+espaçamento das lamelas = próximo + formato do caule = alargado + cor do véu = branco,3,0.3540128015755785
+odor = nenhum + superfície do caule abaixo do anel = lisa,2,0.3535204332840965
+espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule abaixo do anel = lisa,3,0.3535204332840965
+espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + tipo de anel = pendente,4,0.3535204332840965
+formato do chapéu = convexo + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + número de anéis = um,5,0.3535204332840965
+fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco,5,0.3535204332840965
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + cor do véu = branco,6,0.3535204332840965
+classe = comestível + espaçamento das lamelas = próximo + tamanho das lamelas = largo,3,0.35253569670113244
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco,6,0.35253569670113244
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,6,0.35253569670113244
+fixação das lamelas = livre + espaçamento das lamelas = próximo + formato do caule = alargado + cor do véu = branco,4,0.3517971442639094
+classe = venenoso + fixação das lamelas = livre + cor do véu = branco + população = várias,4,0.35056622353520434
+classe = comestível + espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule acima do anel = lisa,4,0.35056622353520434
+manchas (bruises) = sim + fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,5,0.35056622353520434
+classe = comestível + odor = nenhum + superfície do caule acima do anel = lisa,3,0.3495814869522403
+fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + cor do véu = branco + tipo de anel = pendente,5,0.3495814869522403
+classe = comestível + fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,5,0.3495814869522403
+fixação das lamelas = livre + formato do caule = afinado + cor do véu = branco + número de anéis = um + população = várias,5,0.34859675036927623
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,6,0.34859675036927623
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,7,0.34859675036927623
+tamanho das lamelas = largo + formato do caule = alargado,2,0.3481043820777942
+classe = comestível + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + número de anéis = um,4,0.3481043820777942
+tamanho das lamelas = largo + superfície do caule abaixo do anel = lisa + tipo de anel = pendente,3,0.3476120137863122
+fixação das lamelas = livre + tamanho das lamelas = largo + cor do caule abaixo do anel = branco + cor do véu = branco,4,0.3476120137863122
+fixação das lamelas = livre + tamanho das lamelas = largo + cor do caule acima do anel = branco + cor do véu = branco,4,0.3476120137863122
+fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + cor do véu = branco + tipo de anel = pendente,5,0.3476120137863122
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + cor do véu = branco + tipo de anel = pendente,6,0.3476120137863122
+classe = comestível + superfície do caule acima do anel = lisa + número de anéis = um + tipo de anel = pendente,4,0.3466272772033481
+classe = comestível + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco,4,0.3466272772033481
+classe = comestível + tamanho das lamelas = largo + superfície do caule abaixo do anel = lisa + número de anéis = um,4,0.3466272772033481
+classe = comestível + fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um,6,0.3466272772033481
+classe = comestível + superfície do caule abaixo do anel = lisa + tipo de anel = pendente,3,0.34465780403741997
+classe = comestível + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + tipo de anel = pendente,4,0.34465780403741997
+espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa,4,0.34465780403741997
+classe = venenoso + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + população = várias,5,0.34465780403741997
+classe = comestível + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco + tipo de anel = pendente,5,0.34465780403741997
+classe = comestível + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do véu = branco,5,0.34465780403741997
+classe = comestível + odor = nenhum + superfície do caule abaixo do anel = lisa,3,0.3436730674544559
+fixação das lamelas = livre + tamanho das lamelas = largo + formato do caule = afinado + cor do véu = branco + número de anéis = um,5,0.34268833087149186
+fixação das lamelas = livre + tipo de anel = evanescente,2,0.3417035942885278
+classe = venenoso + fixação das lamelas = livre + cor do véu = branco + número de anéis = um + população = várias,5,0.3417035942885278
+manchas (bruises) = sim + fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,6,0.3417035942885278
+fixação das lamelas = livre + cor do véu = branco + tipo de anel = evanescente,3,0.34071885770556376
+classe = comestível + espaçamento das lamelas = próximo + tipo de anel = pendente,3,0.34071885770556376
+classe = comestível + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + número de anéis = um,4,0.34071885770556376
+classe = comestível + fixação das lamelas = livre + tamanho das lamelas = largo + cor do véu = branco + tipo de anel = pendente,5,0.34071885770556376
+espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + número de anéis = um + tipo de anel = pendente,5,0.34071885770556376
+fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,5,0.34071885770556376
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,7,0.3397341211225997
+classe = comestível + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + tipo de anel = pendente,4,0.33874938453963566
+classe = comestível + fixação das lamelas = livre + cor do caule acima do anel = branco + cor do véu = branco,4,0.33874938453963566
+classe = comestível + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa,4,0.33874938453963566
+classe = comestível + manchas (bruises) = sim + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco,5,0.33874938453963566
+odor = nenhum + tamanho das lamelas = largo + superfície do caule abaixo do anel = lisa,3,0.3377646479566716
+odor = nenhum + tamanho das lamelas = largo + superfície do caule acima do anel = lisa,3,0.3377646479566716
+manchas (bruises) = sim + fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,6,0.3377646479566716
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,6,0.3377646479566716
+odor = nenhum + fixação das lamelas = livre + número de anéis = um,3,0.33677991137370755
+fixação das lamelas = livre + espaçamento das lamelas = próximo + formato do caule = afinado + cor do véu = branco + número de anéis = um + população = várias,6,0.33677991137370755
+fixação das lamelas = livre + espaçamento das lamelas = próximo + formato do caule = afinado + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,6,0.33677991137370755
+fixação das lamelas = livre + espaçamento das lamelas = próximo + formato do caule = afinado + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um,6,0.33677991137370755
+odor = nenhum + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco,4,0.3357951747907435
+odor = nenhum + fixação das lamelas = livre + cor do véu = branco + número de anéis = um,4,0.3357951747907435
+classe = comestível + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + tipo de anel = pendente,4,0.3357951747907435
+classe = venenoso + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + número de anéis = um + população = várias,6,0.3357951747907435
+classe = comestível + fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco,6,0.3357951747907435
+espaçamento das lamelas = próximo + formato do caule = alargado + número de anéis = um,3,0.3348104382077794
+manchas (bruises) = não + número de anéis = um + população = várias,3,0.3348104382077794
+classe = comestível + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + número de anéis = um + tipo de anel = pendente,5,0.3348104382077794
+fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um,5,0.3348104382077794
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + cor do véu = branco + número de anéis = um + tipo de anel = pendente,7,0.3348104382077794
+classe = comestível + fixação das lamelas = livre + cor do caule abaixo do anel = branco + cor do véu = branco,4,0.3328409650418513
+formato do chapéu = plano + espaçamento das lamelas = próximo,2,0.33234859675036926
+tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + número de anéis = um,4,0.33185622845888724
+fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,5,0.33185622845888724
+fixação das lamelas = livre + formato do caule = alargado + número de anéis = um,3,0.3308714918759232
+classe = comestível + odor = nenhum + tamanho das lamelas = largo + número de anéis = um,4,0.3308714918759232
+classe = comestível + odor = nenhum + fixação das lamelas = livre + cor do véu = branco + número de anéis = um,5,0.3308714918759232
+fixação das lamelas = livre + formato do caule = alargado + cor do véu = branco + número de anéis = um,4,0.32988675529295913
+odor = nenhum + fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do véu = branco,4,0.32988675529295913
+tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + tipo de anel = pendente,4,0.32988675529295913
+espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule abaixo do anel = lisa + tipo de anel = pendente,4,0.32988675529295913
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule abaixo do anel = lisa + cor do véu = branco,6,0.32988675529295913
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + cor do véu = branco + tipo de anel = pendente,7,0.32988675529295913
+classe = comestível + odor = nenhum + tamanho das lamelas = largo + superfície do caule abaixo do anel = lisa,4,0.3289020187099951
+classe = comestível + odor = nenhum + tamanho das lamelas = largo + superfície do caule acima do anel = lisa,4,0.3289020187099951
+classe = comestível + espaçamento das lamelas = próximo + tamanho das lamelas = largo + tipo de anel = pendente,4,0.3289020187099951
+classe = comestível + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + cor do véu = branco,5,0.3289020187099951
+manchas (bruises) = sim + fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,7,0.3289020187099951
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,7,0.3289020187099951
+classe = comestível + espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + tipo de anel = pendente,5,0.326932545544067
+classe = comestível + espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa,5,0.326932545544067
+classe = comestível + manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + cor do véu = branco,7,0.326932545544067
+formato do chapéu = plano + espaçamento das lamelas = próximo + cor do véu = branco,3,0.32644017725258495
+classe = comestível + odor = nenhum + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco,5,0.3259478089611029
+formato do chapéu = plano + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco,4,0.3257016248153619
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,7,0.3249630723781389
+tamanho das lamelas = largo + formato do caule = alargado + cor do véu = branco,3,0.32447070408665685
+classe = comestível + fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,6,0.32447070408665685
+formato do chapéu = convexo + tamanho das lamelas = largo,2,0.32397833579517477
+fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,5,0.32397833579517477
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco,5,0.32397833579517477
+manchas (bruises) = não + espaçamento das lamelas = próximo + número de anéis = um + população = várias,4,0.3229935992122107
+classe = comestível + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + número de anéis = um + tipo de anel = pendente,5,0.3229935992122107
+manchas (bruises) = não + fixação das lamelas = livre + cor do véu = branco + número de anéis = um + população = várias,5,0.3229935992122107
+classe = comestível + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + número de anéis = um,5,0.3229935992122107
+classe = comestível + espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + número de anéis = um + tipo de anel = pendente,6,0.3229935992122107
+classe = comestível + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,6,0.3229935992122107
+classe = comestível + fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,6,0.3229935992122107
+fixação das lamelas = livre + tamanho das lamelas = largo + formato do caule = alargado + cor do véu = branco,4,0.3222550467749877
+fixação das lamelas = livre + cor do caule abaixo do anel = branco + cor do véu = branco + tipo de anel = pendente,4,0.3210241260462826
+fixação das lamelas = livre + cor do caule acima do anel = branco + cor do véu = branco + tipo de anel = pendente,4,0.3210241260462826
+classe = comestível + tamanho das lamelas = largo + superfície do caule abaixo do anel = lisa + tipo de anel = pendente,4,0.3210241260462826
+classe = comestível + fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,5,0.3210241260462826
+espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + tipo de anel = pendente,5,0.3210241260462826
+classe = comestível + fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + cor do véu = branco + tipo de anel = pendente,6,0.3210241260462826
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco,7,0.3210241260462826
+classe = comestível + odor = nenhum + fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do véu = branco,5,0.32003938946331856
+manchas (bruises) = não + tamanho das lamelas = largo,2,0.31954702117183653
+odor = nenhum + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa,3,0.31954702117183653
+classe = comestível + fixação das lamelas = livre + formato do caule = afinado + cor do véu = branco + número de anéis = um,5,0.3190546528803545
+fixação das lamelas = livre + formato do caule = afinado + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,5,0.3190546528803545
+fixação das lamelas = livre + formato do caule = afinado + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um,5,0.3190546528803545
+formato do chapéu = convexo + tamanho das lamelas = largo + cor do véu = branco,3,0.31806991629739045
+manchas (bruises) = não + fixação das lamelas = livre + número de anéis = um + tipo de anel = evanescente,4,0.31806991629739045
+formato do chapéu = convexo + fixação das lamelas = livre + tamanho das lamelas = largo + cor do véu = branco,4,0.3173313638601674
+manchas (bruises) = não + fixação das lamelas = livre + cor do véu = branco + número de anéis = um + tipo de anel = evanescente,5,0.3170851797144264
+classe = comestível + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + tipo de anel = pendente,5,0.3170851797144264
+espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule abaixo do anel = lisa + número de anéis = um + tipo de anel = pendente,5,0.3170851797144264
+classe = comestível + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um,6,0.3170851797144264
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,8,0.3170851797144264
+formato do chapéu = plano + espaçamento das lamelas = próximo + número de anéis = um,3,0.31610044313146235
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,8,0.31610044313146235
+classe = comestível + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + tipo de anel = pendente,5,0.3151157065484983
+classe = comestível + manchas (bruises) = sim + fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco,6,0.3151157065484983
+classe = comestível + manchas (bruises) = sim + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco + tipo de anel = pendente,6,0.3151157065484983
+classe = comestível + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do véu = branco + tipo de anel = pendente,6,0.3151157065484983
+classe = comestível + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco,6,0.3151157065484983
+superfície do chapéu = lisa,1,0.31462333825701627
+odor = nenhum + fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule abaixo do anel = lisa + cor do véu = branco,5,0.31413096996553425
+odor = nenhum + fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + cor do véu = branco,5,0.31413096996553425
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco,5,0.31413096996553425
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco,5,0.31413096996553425
+espaçamento das lamelas = próximo + tamanho das lamelas = largo + formato do caule = alargado,3,0.3126538650910881
+classe = comestível + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + tipo de anel = pendente,5,0.3121614967996061
+classe = comestível + fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,6,0.3121614967996061
+fixação das lamelas = livre + espaçamento das lamelas = próximo + formato do caule = alargado + cor do véu = branco + número de anéis = um,5,0.31117676021664203
+classe = comestível + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + número de anéis = um + tipo de anel = pendente,6,0.31117676021664203
+manchas (bruises) = não + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + número de anéis = um + população = várias,6,0.31117676021664203
+classe = comestível + manchas (bruises) = sim + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,7,0.31117676021664203
+classe = comestível + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,7,0.31117676021664203
+formato do chapéu = plano + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + número de anéis = um,5,0.310192023633678
+fixação das lamelas = livre + formato do caule = afinado + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,6,0.310192023633678
+classe = comestível + odor = nenhum + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa,4,0.30969965534219596
+fixação das lamelas = livre + tamanho das lamelas = estreito + número de anéis = um,3,0.30920728705071393
+fixação das lamelas = livre + tamanho das lamelas = estreito + cor do véu = branco + número de anéis = um,4,0.3082225504677499
+classe = venenoso + manchas (bruises) = não + fixação das lamelas = livre + cor do véu = branco + número de anéis = um + população = várias,6,0.3082225504677499
+espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + número de anéis = um + tipo de anel = pendente,6,0.3082225504677499
+fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,6,0.3082225504677499
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco,5,0.30773018217626785
+manchas (bruises) = não + fixação das lamelas = livre + formato do caule = afinado + cor do véu = branco + número de anéis = um + tipo de anel = evanescente,6,0.3072378138847858
+classe = comestível + odor = nenhum + fixação das lamelas = livre + tamanho das lamelas = largo + formato do caule = afinado + cor do véu = branco + número de anéis = um,7,0.3072378138847858
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco,5,0.3062530773018218
+fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,6,0.3062530773018218
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,7,0.3062530773018218
+odor = nenhum + superfície do caule acima do anel = lisa + número de anéis = um,3,0.3052683407188577
+odor = nenhum + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa,4,0.3052683407188577
+classe = comestível + odor = nenhum + fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule abaixo do anel = lisa + cor do véu = branco,6,0.3052683407188577
+classe = comestível + odor = nenhum + fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + cor do véu = branco,6,0.3052683407188577
+classe = comestível + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + cor do véu = branco + tipo de anel = pendente,6,0.3052683407188577
+classe = comestível + odor = nenhum + superfície do caule acima do anel = lisa + número de anéis = um,4,0.30428360413589367
+classe = comestível + fixação das lamelas = livre + tamanho das lamelas = largo + cor do caule abaixo do anel = branco + cor do véu = branco,5,0.3032988675529296
+classe = comestível + fixação das lamelas = livre + tamanho das lamelas = largo + cor do caule acima do anel = branco + cor do véu = branco,5,0.3032988675529296
+classe = comestível + espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + tipo de anel = pendente,6,0.3032988675529296
+classe = comestível + manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco,8,0.3032988675529296
+classe = comestível + manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + cor do véu = branco + tipo de anel = pendente,8,0.3032988675529296
+fixação das lamelas = livre + raiz do caule = bulbosa + cor do véu = branco + habitat = bosques,4,0.3023141309699655
+classe = venenoso + manchas (bruises) = não + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + número de anéis = um + população = várias,7,0.3023141309699655
+fixação das lamelas = livre + raiz do caule = bulbosa + cor do véu = branco + número de anéis = um + habitat = bosques,5,0.30132939438700146
+formato do chapéu = convexo + tamanho das lamelas = largo + número de anéis = um,3,0.3003446578040374
+odor = nenhum + tipo de anel = pendente,2,0.29935992122107336
+odor = nenhum + superfície do caule abaixo do anel = lisa + número de anéis = um,3,0.29935992122107336
+fixação das lamelas = livre + raiz do caule = bulbosa + cor do véu = branco + tipo de anel = pendente,4,0.29935992122107336
+classe = comestível + espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + número de anéis = um + tipo de anel = pendente,7,0.29935992122107336
+classe = comestível + fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,7,0.29935992122107336
+classe = comestível + fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,7,0.29935992122107336
+classe = comestível + manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,9,0.29935992122107336
+classe = comestível + odor = nenhum + superfície do caule abaixo do anel = lisa + número de anéis = um,4,0.2983751846381093
+classe = comestível + fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,6,0.29739044805514525
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,8,0.29739044805514525
+odor = nenhum + espaçamento das lamelas = próximo,2,0.2964057114721812
+classe = comestível + odor = nenhum + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa,5,0.2964057114721812
+manchas (bruises) = não + tamanho das lamelas = largo + cor do véu = branco,3,0.2959133431806992
+odor = nenhum + fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco,5,0.2959133431806992
+superfície do caule acima do anel = lisa + população = várias,2,0.29542097488921715
+fixação das lamelas = livre + formato do caule = afinado + cor do véu = branco + número de anéis = um + habitat = bosques,5,0.29542097488921715
+formato do chapéu = convexo + fixação das lamelas = livre + tamanho das lamelas = largo + cor do véu = branco + número de anéis = um,5,0.2944362383062531
+fixação das lamelas = livre + tamanho das lamelas = largo + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco,5,0.2944362383062531
+fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco,5,0.2944362383062531
+cor dos esporos = branco,1,0.29394387001477107
+manchas (bruises) = não + fixação das lamelas = livre + tamanho das lamelas = largo + cor do véu = branco,4,0.29369768586903006
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,8,0.29345150172328904
+cor do véu = branco + cor dos esporos = branco,2,0.292959133431807
+formato do chapéu = convexo + superfície do caule acima do anel = lisa,2,0.29246676514032494
+superfície do caule abaixo do anel = lisa + população = várias,2,0.29246676514032494
+manchas (bruises) = não + superfície do caule acima do anel = sedosa + cor do véu = branco,3,0.2919743968488429
+fixação das lamelas = livre + cor dos esporos = branco,2,0.2917282127031019
+classe = comestível + manchas (bruises) = sim + fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,7,0.2914820285573609
+classe = comestível + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,7,0.2914820285573609
+superfície do chapéu = lisa + fixação das lamelas = livre + cor do véu = branco,3,0.29098966026587886
+fixação das lamelas = livre + cor do véu = branco + cor dos esporos = branco,3,0.29074347612013784
+odor = nenhum + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa,3,0.29049729197439683
+manchas (bruises) = não + fixação das lamelas = livre + superfície do caule acima do anel = sedosa + cor do véu = branco,4,0.2897587395371738
+classe = comestível + odor = nenhum + tipo de anel = pendente,3,0.2895125553914328
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um + habitat = bosques,5,0.2895125553914328
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,6,0.2895125553914328
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um,6,0.2895125553914328
+espaçamento das lamelas = próximo + tamanho das lamelas = largo + formato do caule = alargado + cor do véu = branco,4,0.28902018709995075
+classe = comestível + fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,7,0.28852781880846873
+manchas (bruises) = não + fixação das lamelas = livre + cor do caule acima do anel = branco + cor do véu = branco,4,0.2875430822255047
+classe = comestível + fixação das lamelas = livre + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um,5,0.2875430822255047
+fixação das lamelas = livre + tamanho das lamelas = largo + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,5,0.2875430822255047
+fixação das lamelas = livre + tamanho das lamelas = largo + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um,5,0.2875430822255047
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,6,0.2875430822255047
+classe = comestível + manchas (bruises) = sim + fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,8,0.2875430822255047
+classe = comestível + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,8,0.2875430822255047
+fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + formato do caule = alargado + cor do véu = branco,5,0.28680452978828164
+odor = nenhum + tamanho das lamelas = largo + tipo de anel = pendente,3,0.2865583456425406
+formato do chapéu = convexo + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco,4,0.2865583456425406
+classe = comestível + odor = nenhum + fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco,6,0.2860659773510586
+superfície do chapéu = fibrosa + fixação das lamelas = livre + cor do véu = branco,3,0.28557360905957657
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco + tipo de anel = pendente,5,0.28557360905957657
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco + tipo de anel = pendente,5,0.28557360905957657
+formato do chapéu = plano + tamanho das lamelas = largo,2,0.28508124076809455
+superfície do caule acima do anel = lisa + número de anéis = um + população = várias,3,0.2845888724766125
+odor = nenhum + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa,4,0.2845888724766125
+fixação das lamelas = livre + raiz do caule = bulbosa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,5,0.2845888724766125
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco,5,0.2845888724766125
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco,5,0.2845888724766125
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,9,0.2845888724766125
+classe = comestível + odor = nenhum + espaçamento das lamelas = próximo,3,0.28360413589364847
+manchas (bruises) = não + fixação das lamelas = livre + superfície do caule abaixo do anel = sedosa + cor do véu = branco,4,0.28360413589364847
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco + população = várias,4,0.28360413589364847
+fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + habitat = bosques,5,0.28360413589364847
+classe = comestível + odor = nenhum + tamanho das lamelas = largo + superfície do caule abaixo do anel = lisa + número de anéis = um,5,0.28360413589364847
+classe = comestível + odor = nenhum + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + número de anéis = um,5,0.28360413589364847
+fixação das lamelas = livre + espaçamento das lamelas = próximo + formato do caule = afinado + cor do véu = branco + número de anéis = um + habitat = bosques,6,0.28360413589364847
+fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule abaixo do anel = lisa + cor do véu = branco,4,0.2826193993106844
+fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + cor do véu = branco,4,0.2826193993106844
+superfície do caule abaixo do anel = lisa + número de anéis = um + população = várias,3,0.2816346627277203
+classe = comestível + odor = nenhum + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa,4,0.2816346627277203
+odor = nenhum + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um,5,0.2816346627277203
+classe = comestível + fixação das lamelas = livre + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,5,0.2816346627277203
+odor = nenhum + fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco,6,0.2816346627277203
+cor do chapéu = marrom,1,0.2811422944362383
+fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do véu = branco + população = várias,4,0.28064992614475626
+classe = comestível + odor = nenhum + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um,6,0.28064992614475626
+odor = nenhum + superfície do caule abaixo do anel = lisa + tipo de anel = pendente,3,0.2796651895617922
+odor = nenhum + superfície do caule acima do anel = lisa + tipo de anel = pendente,3,0.2796651895617922
+fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,5,0.2796651895617922
+fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + cor do véu = branco + tipo de anel = pendente,5,0.2796651895617922
+classe = comestível + fixação das lamelas = livre + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco,5,0.2796651895617922
+classe = comestível + manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,9,0.2796651895617922
+formato do chapéu = plano + tamanho das lamelas = largo + cor do véu = branco,3,0.2791728212703102
+fixação das lamelas = livre + espaçamento das lamelas = próximo + raiz do caule = bulbosa + cor do véu = branco + habitat = bosques,5,0.27868045297882815
+fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco,5,0.27868045297882815
+formato do chapéu = plano + fixação das lamelas = livre + tamanho das lamelas = largo + cor do véu = branco,4,0.27843426883308714
+superfície do chapéu = lisa + número de anéis = um,2,0.2776957163958641
+formato do chapéu = convexo + superfície do caule abaixo do anel = lisa,2,0.2776957163958641
+manchas (bruises) = não + tamanho das lamelas = largo + número de anéis = um,3,0.2776957163958641
+classe = comestível + odor = nenhum + tamanho das lamelas = largo + tipo de anel = pendente,4,0.2776957163958641
+manchas (bruises) = não + fixação das lamelas = livre + cor do caule abaixo do anel = branco + cor do véu = branco,4,0.2776957163958641
+fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = estreito + cor do véu = branco + número de anéis = um,5,0.2776957163958641
+fixação das lamelas = livre + espaçamento das lamelas = próximo + raiz do caule = bulbosa + cor do véu = branco + número de anéis = um + habitat = bosques,6,0.2776957163958641
+fixação das lamelas = livre + tamanho das lamelas = largo + formato do caule = afinado + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,6,0.2776957163958641
+fixação das lamelas = livre + tamanho das lamelas = largo + formato do caule = afinado + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um,6,0.2776957163958641
+manchas (bruises) = não + formato do caule = alargado,2,0.2772033481043821
+formato do chapéu = convexo + superfície do caule acima do anel = lisa + número de anéis = um,3,0.27671097981290005
+odor = nenhum + fixação das lamelas = livre + cor do véu = branco + tipo de anel = pendente,4,0.275726243229936
+classe = comestível + odor = nenhum + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa,5,0.275726243229936
+odor = nenhum + fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,5,0.275726243229936
+classe = comestível + manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,10,0.275726243229936
+odor = nenhum + espaçamento das lamelas = próximo + tamanho das lamelas = largo,3,0.27474150664697194
+espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + população = várias,3,0.27474150664697194
+fixação das lamelas = livre + espaçamento das lamelas = próximo + raiz do caule = bulbosa + cor do véu = branco + tipo de anel = pendente,5,0.27474150664697194
+classe = comestível + odor = nenhum + fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,6,0.27474150664697194
+fixação das lamelas = livre + espaçamento das lamelas = próximo + formato do caule = afinado + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,7,0.27474150664697194
+odor = nenhum + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + número de anéis = um,4,0.2742491383554899
+classe = venenoso + manchas (bruises) = não + espaçamento das lamelas = próximo + superfície do caule acima do anel = sedosa + cor do véu = branco,5,0.2742491383554899
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um,6,0.2742491383554899
+classe = venenoso + fixação das lamelas = livre + tamanho das lamelas = estreito + número de anéis = um,4,0.2737567700640079
+manchas (bruises) = sim + fixação das lamelas = livre + raiz do caule = bulbosa + cor do véu = branco + tipo de anel = pendente,5,0.2737567700640079
+fixação das lamelas = livre + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco + tipo de anel = pendente,5,0.2737567700640079
+classe = comestível + odor = nenhum + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + número de anéis = um,5,0.27326440177252587
+odor = nenhum + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco,4,0.27277203348104384
+classe = venenoso + fixação das lamelas = livre + tamanho das lamelas = estreito + cor do véu = branco + número de anéis = um,5,0.27277203348104384
+odor = nenhum + espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa,5,0.27277203348104384
+fixação das lamelas = livre + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um + tipo de anel = pendente,5,0.27277203348104384
+fixação das lamelas = livre + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um + tipo de anel = pendente,5,0.27277203348104384
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um + população = várias,5,0.27277203348104384
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,6,0.27277203348104384
+classe = comestível + odor = nenhum + fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco,7,0.27277203348104384
+fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco,5,0.2722796651895618
+classe = venenoso + manchas (bruises) = não + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = sedosa + cor do véu = branco,6,0.2720334810438208
+espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa + população = várias,3,0.2717872968980798
+formato do chapéu = convexo + fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do véu = branco,4,0.2717872968980798
+classe = comestível + fixação das lamelas = livre + formato do caule = afinado + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,6,0.2717872968980798
+classe = comestível + fixação das lamelas = livre + formato do caule = afinado + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um,6,0.2717872968980798
+espaçamento das lamelas = próximo + tamanho das lamelas = largo + cor do véu = branco + habitat = bosques,4,0.27129492860659776
+cor do chapéu = marrom + número de anéis = um,2,0.2708025603151157
+odor = nenhum + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + tipo de anel = pendente,4,0.2708025603151157
+fixação das lamelas = livre + tamanho das lamelas = estreito + cor do véu = branco + número de anéis = um + população = várias,5,0.2708025603151157
+formato do chapéu = convexo + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um,5,0.2708025603151157
+classe = comestível + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco,5,0.2708025603151157
+fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,6,0.2708025603151157
+espaçamento das lamelas = próximo + tamanho das lamelas = largo + formato do caule = alargado + número de anéis = um,4,0.26981782373215163
+classe = comestível + odor = nenhum + superfície do caule abaixo do anel = lisa + tipo de anel = pendente,4,0.26981782373215163
+classe = comestível + odor = nenhum + superfície do caule acima do anel = lisa + tipo de anel = pendente,4,0.26981782373215163
+fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,5,0.26981782373215163
+fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um,5,0.26981782373215163
+fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + população = várias,5,0.26981782373215163
+classe = venenoso + manchas (bruises) = não + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = sedosa + cor do véu = branco + número de anéis = um,7,0.26981782373215163
+fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + cor do véu = branco + habitat = bosques,5,0.2690792712949286
+formato do chapéu = plano + tamanho das lamelas = largo + número de anéis = um,3,0.2688330871491876
+superfície do chapéu = fibrosa + fixação das lamelas = livre + cor do véu = branco + número de anéis = um,4,0.2678483505662235
+classe = comestível + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco,5,0.2678483505662235
+odor = nenhum + tamanho das lamelas = largo + superfície do caule abaixo do anel = lisa + tipo de anel = pendente,4,0.2668636139832595
+odor = nenhum + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + tipo de anel = pendente,4,0.2668636139832595
+odor = nenhum + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do véu = branco,5,0.2668636139832595
+fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + raiz do caule = bulbosa + cor do véu = branco + habitat = bosques,6,0.2668636139832595
+fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,6,0.2668636139832595
+fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,6,0.2668636139832595
+classe = comestível + odor = nenhum + espaçamento das lamelas = próximo + tamanho das lamelas = largo,4,0.2658788774002954
+classe = comestível + odor = nenhum + fixação das lamelas = livre + cor do véu = branco + tipo de anel = pendente,5,0.2658788774002954
+classe = venenoso + odor = fétido + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + número de anéis = um,6,0.2658788774002954
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + habitat = bosques,6,0.2658788774002954
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um + habitat = bosques,6,0.2658788774002954
+classe = venenoso + manchas (bruises) = não + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule abaixo do anel = sedosa + cor do véu = branco + número de anéis = um,7,0.2658788774002954
+fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + raiz do caule = bulbosa + cor do véu = branco + número de anéis = um + habitat = bosques,7,0.2658788774002954
+manchas (bruises) = não + cor dos esporos = branco,2,0.2653865091088134
+formato do chapéu = convexo + espaçamento das lamelas = próximo + tamanho das lamelas = largo,3,0.26489414081733137
+manchas (bruises) = não + fixação das lamelas = livre + tamanho das lamelas = estreito + número de anéis = um,4,0.26489414081733137
+superfície do chapéu = escamosa + espaçamento das lamelas = próximo + tamanho das lamelas = largo + cor do véu = branco,4,0.26489414081733137
+fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco,5,0.26489414081733137
+fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco,5,0.26489414081733137
+fixação das lamelas = livre + cor do véu = branco + habitat = gramíneas,3,0.26440177252584934
+manchas (bruises) = não + cor do véu = branco + cor dos esporos = branco,3,0.26440177252584934
+espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + número de anéis = um + população = várias,4,0.2639094042343673
+manchas (bruises) = não + fixação das lamelas = livre + tamanho das lamelas = estreito + cor do véu = branco + número de anéis = um,5,0.2639094042343673
+classe = comestível + odor = nenhum + espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa,6,0.2639094042343673
+manchas (bruises) = não + fixação das lamelas = livre + cor dos esporos = branco,3,0.2631708517971443
+odor = nenhum + espaçamento das lamelas = próximo + tipo de anel = pendente,3,0.26292466765140327
+formato do chapéu = plano + fixação das lamelas = livre + tamanho das lamelas = largo + cor do véu = branco + número de anéis = um,5,0.26292466765140327
+odor = nenhum + fixação das lamelas = livre + tamanho das lamelas = largo + cor do véu = branco + tipo de anel = pendente,5,0.26292466765140327
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do véu = branco + população = várias,5,0.26292466765140327
+fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + raiz do caule = bulbosa + cor do véu = branco + tipo de anel = pendente,6,0.26292466765140327
+superfície do chapéu = escamosa + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + cor do véu = branco,5,0.26267848350566225
+manchas (bruises) = não + fixação das lamelas = livre + cor do véu = branco + cor dos esporos = branco,4,0.2621861152141802
+formato do chapéu = convexo + superfície do caule abaixo do anel = lisa + número de anéis = um,3,0.2619399310684392
+manchas (bruises) = sim + fixação das lamelas = livre + cor do caule abaixo do anel = branco + cor do véu = branco,4,0.2619399310684392
+manchas (bruises) = sim + fixação das lamelas = livre + cor do caule acima do anel = branco + cor do véu = branco,4,0.2619399310684392
+fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco + tipo de anel = pendente,5,0.2619399310684392
+fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco + tipo de anel = pendente,5,0.2619399310684392
+espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa + número de anéis = um + população = várias,4,0.26095519448547516
+odor = nenhum + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + tipo de anel = pendente,5,0.26095519448547516
+classe = comestível + odor = nenhum + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + tipo de anel = pendente,5,0.26095519448547516
+fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do caule abaixo do anel = branco + cor do véu = branco + tipo de anel = pendente,5,0.26095519448547516
+fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do caule acima do anel = branco + cor do véu = branco + tipo de anel = pendente,5,0.26095519448547516
+manchas (bruises) = sim + fixação das lamelas = livre + raiz do caule = bulbosa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,6,0.26095519448547516
+odor = nenhum + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco,6,0.26095519448547516
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + raiz do caule = bulbosa + cor do véu = branco + tipo de anel = pendente,7,0.26095519448547516
+classe = comestível + odor = nenhum + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco,5,0.25997045790251105
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa + cor do véu = branco + população = várias,5,0.25997045790251105
+classe = venenoso + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = estreito + cor do véu = branco + número de anéis = um,6,0.25997045790251105
+fixação das lamelas = livre + formato do caule = afinado + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + habitat = bosques,6,0.25997045790251105
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + habitat = bosques,6,0.25997045790251105
+fixação das lamelas = livre + formato do caule = afinado + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um + habitat = bosques,6,0.25997045790251105
+classe = comestível + odor = nenhum + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + número de anéis = um,6,0.25997045790251105
+fixação das lamelas = livre + espaçamento das lamelas = próximo + raiz do caule = bulbosa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,6,0.25997045790251105
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,6,0.25997045790251105
+fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,6,0.25997045790251105
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um,6,0.25997045790251105
+manchas (bruises) = sim + fixação das lamelas = livre + formato do caule = afinado + raiz do caule = bulbosa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,7,0.25997045790251105
+classe = comestível + odor = nenhum + fixação das lamelas = livre + tamanho das lamelas = largo + formato do caule = afinado + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,8,0.25997045790251105
+classe = comestível + odor = nenhum + fixação das lamelas = livre + tamanho das lamelas = largo + formato do caule = afinado + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um,8,0.25997045790251105
+fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,6,0.25947808961102903
+formato do chapéu = convexo + espaçamento das lamelas = próximo + tamanho das lamelas = largo + cor do véu = branco,4,0.258985721319547
+formato do chapéu = convexo + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + cor do véu = branco,5,0.25824716888232396
+odor = nenhum + espaçamento das lamelas = próximo + número de anéis = um,3,0.25800098473658295
+classe = comestível + odor = nenhum + tamanho das lamelas = largo + superfície do caule abaixo do anel = lisa + tipo de anel = pendente,5,0.25800098473658295
+odor = nenhum + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + tipo de anel = pendente,5,0.25800098473658295
+classe = comestível + odor = nenhum + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + tipo de anel = pendente,5,0.25800098473658295
+classe = comestível + odor = nenhum + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do véu = branco,6,0.25800098473658295
+fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,6,0.25800098473658295
+fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,7,0.25800098473658295
+cor do chapéu = marrom + cor do véu = branco,2,0.2575086164451009
+cor do chapéu = marrom + fixação das lamelas = livre + cor do véu = branco,3,0.2567700640078779
+superfície do chapéu = escamosa + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco,4,0.25652387986213687
+odor = nenhum + fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,5,0.25603151157065485
+odor = nenhum + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco + tipo de anel = pendente,5,0.25603151157065485
+formato do chapéu = convexo + fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,5,0.25603151157065485
+manchas (bruises) = sim + fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,6,0.25603151157065485
+manchas (bruises) = sim + fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + cor do véu = branco + tipo de anel = pendente,6,0.25603151157065485
+fixação das lamelas = livre + espaçamento das lamelas = próximo + raiz do caule = bulbosa + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,6,0.2550467749876908
+fixação das lamelas = livre + espaçamento das lamelas = próximo + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + cor do véu = branco + tipo de anel = pendente,6,0.2550467749876908
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um + tipo de anel = pendente,6,0.2550467749876908
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um + tipo de anel = pendente,6,0.2550467749876908
+superfície do chapéu = escamosa + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do véu = branco,5,0.25455440669620877
+superfície do chapéu = lisa + fixação das lamelas = livre + cor do véu = branco + número de anéis = um,4,0.25406203840472674
+odor = nenhum + fixação das lamelas = livre + cor do caule acima do anel = branco + cor do véu = branco,4,0.25406203840472674
+classe = comestível + odor = nenhum + espaçamento das lamelas = próximo + tipo de anel = pendente,4,0.25406203840472674
+classe = comestível + odor = nenhum + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + número de anéis = um,5,0.25406203840472674
+manchas (bruises) = não + fixação das lamelas = livre + tamanho das lamelas = largo + cor do véu = branco + número de anéis = um,5,0.25406203840472674
+classe = comestível + odor = nenhum + fixação das lamelas = livre + tamanho das lamelas = largo + cor do véu = branco + tipo de anel = pendente,6,0.25406203840472674
+formato do chapéu = convexo + espaçamento das lamelas = próximo + tamanho das lamelas = largo + número de anéis = um,4,0.2530773018217627
+manchas (bruises) = não + formato do caule = alargado + cor do véu = branco,3,0.25258493353028066
+formato do chapéu = convexo + fixação das lamelas = livre + cor do caule acima do anel = branco + cor do véu = branco,4,0.25209256523879864
+manchas (bruises) = não + fixação das lamelas = livre + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um,5,0.25209256523879864
+classe = comestível + odor = nenhum + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + tipo de anel = pendente,6,0.25209256523879864
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um + população = várias,6,0.25209256523879864
+classe = comestível + fixação das lamelas = livre + tamanho das lamelas = largo + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,6,0.25209256523879864
+classe = comestível + fixação das lamelas = livre + tamanho das lamelas = largo + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um,6,0.25209256523879864
+classe = comestível + odor = nenhum + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco,7,0.25209256523879864
+manchas (bruises) = não + fixação das lamelas = livre + formato do caule = alargado,3,0.2513540128015756
+formato do chapéu = convexo + manchas (bruises) = não,2,0.2511078286558346
+superfície do chapéu = fibrosa + fixação das lamelas = livre + tamanho das lamelas = largo + cor do véu = branco,4,0.2511078286558346
+odor = nenhum + espaçamento das lamelas = próximo + tamanho das lamelas = largo + tipo de anel = pendente,4,0.2511078286558346
+odor = nenhum + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + cor do véu = branco,5,0.2511078286558346
+espaçamento das lamelas = próximo + cor do véu = branco + cor dos esporos = branco,3,0.25061546036435256
+odor = nenhum + fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,6,0.25061546036435256
+manchas (bruises) = não + fixação das lamelas = livre + formato do caule = alargado + cor do véu = branco,4,0.25036927621861155
+manchas (bruises) = sim + fixação das lamelas = livre + cor do caule abaixo do anel = branco + cor do véu = branco + tipo de anel = pendente,5,0.25012309207287053
+manchas (bruises) = sim + fixação das lamelas = livre + cor do caule acima do anel = branco + cor do véu = branco + tipo de anel = pendente,5,0.25012309207287053
+manchas (bruises) = sim + odor = nenhum + fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco,6,0.25012309207287053
+classe = comestível + fixação das lamelas = livre + tamanho das lamelas = largo + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco,6,0.25012309207287053
+classe = comestível + odor = nenhum + fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,7,0.24963072378138848
+formato do chapéu = convexo + fixação das lamelas = livre + cor do caule abaixo do anel = branco + cor do véu = branco,4,0.24913835548990645
+fixação das lamelas = livre + raiz do caule = bulbosa + cor do véu = branco + tipo de anel = pendente + habitat = bosques,5,0.24913835548990645
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do caule abaixo do anel = branco + cor do véu = branco,5,0.24913835548990645
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do caule acima do anel = branco + cor do véu = branco,5,0.24913835548990645
+odor = nenhum + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + número de anéis = um + tipo de anel = pendente,5,0.24913835548990645
+odor = nenhum + espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + tipo de anel = pendente,6,0.24913835548990645
+classe = comestível + odor = nenhum + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + tipo de anel = pendente,6,0.24913835548990645
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + população = várias,6,0.24913835548990645
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco,6,0.24913835548990645
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco,6,0.24913835548990645
+manchas (bruises) = sim + odor = nenhum + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco,8,0.24913835548990645
+fixação das lamelas = livre + tamanho das lamelas = largo + cor do véu = branco + habitat = gramíneas,4,0.24864598719842443
+fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + cor dos esporos = branco,4,0.24839980305268342
+formato do chapéu = plano + fixação das lamelas = livre + formato do caule = afinado + cor do véu = branco + número de anéis = um,5,0.2481536189069424
+formato do chapéu = convexo + fixação das lamelas = livre + formato do caule = afinado + cor do véu = branco + número de anéis = um,5,0.2481536189069424
+classe = venenoso + fixação das lamelas = livre + espaçamento das lamelas = próximo + formato do caule = afinado + cor do véu = branco + número de anéis = um,6,0.2481536189069424
+fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um + tipo de anel = pendente,6,0.2481536189069424
+fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um + tipo de anel = pendente,6,0.2481536189069424
+fixação das lamelas = livre + espaçamento das lamelas = próximo + formato do caule = afinado + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + habitat = bosques,7,0.2481536189069424
+fixação das lamelas = livre + espaçamento das lamelas = próximo + formato do caule = afinado + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um + habitat = bosques,7,0.2481536189069424
+classe = comestível + odor = nenhum + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + número de anéis = um + tipo de anel = pendente,7,0.2481536189069424
+classe = comestível + fixação das lamelas = livre + formato do caule = afinado + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,7,0.2481536189069424
+fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente + habitat = bosques,8,0.2481536189069424
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + formato do caule = afinado + raiz do caule = bulbosa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,9,0.2481536189069424
+fixação das lamelas = livre + tipo de anel = evanescente + cor dos esporos = branco,3,0.24716888232397832
+cor do chapéu = marrom + fixação das lamelas = livre + cor do véu = branco + número de anéis = um,4,0.24716888232397832
+fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = estreito + cor do véu = branco + número de anéis = um + população = várias,6,0.24716888232397832
+odor = nenhum + fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,6,0.24716888232397832
+formato do chapéu = convexo + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + cor do véu = branco + número de anéis = um,6,0.24716888232397832
+manchas (bruises) = sim + fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,7,0.24716888232397832
+cor do chapéu = marrom + espaçamento das lamelas = próximo,2,0.2466765140324963
+fixação das lamelas = livre + cor do véu = branco + tipo de anel = evanescente + cor dos esporos = branco,4,0.24618414574101427
+manchas (bruises) = não + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = estreito + cor do véu = branco + número de anéis = um,6,0.24618414574101427
+fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + formato do caule = alargado + cor do véu = branco + número de anéis = um,6,0.24618414574101427
+classe = comestível + odor = nenhum + fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,6,0.24618414574101427
+classe = comestível + odor = nenhum + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco + tipo de anel = pendente,6,0.24618414574101427
+fixação das lamelas = livre + espaçamento das lamelas = próximo + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,7,0.24618414574101427
+formato do chapéu = convexo + manchas (bruises) = não + cor do véu = branco,3,0.24519940915805022
+fixação das lamelas = livre + tamanho das lamelas = largo + formato do caule = afinado + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,7,0.24519940915805022
+formato do chapéu = convexo + manchas (bruises) = não + fixação das lamelas = livre + cor do véu = branco,4,0.24446085672082718
+formato do chapéu = convexo + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa,3,0.24421467257508617
+odor = nenhum + fixação das lamelas = livre + cor do caule abaixo do anel = branco + cor do véu = branco,4,0.24421467257508617
+fixação das lamelas = livre + raiz do caule = bulbosa + cor do véu = branco + população = várias,4,0.24421467257508617
+manchas (bruises) = sim + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco,5,0.24421467257508617
+manchas (bruises) = sim + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco,5,0.24421467257508617
+classe = venenoso + fixação das lamelas = livre + tamanho das lamelas = estreito + cor do véu = branco + número de anéis = um + população = várias,6,0.24421467257508617
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco + tipo de anel = pendente,6,0.24421467257508617
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco + tipo de anel = pendente,6,0.24421467257508617
+manchas (bruises) = não + fixação das lamelas = livre + tamanho das lamelas = estreito + cor do véu = branco + número de anéis = um + população = várias,6,0.24322993599212211
+odor = nenhum + fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,6,0.24322993599212211
+odor = nenhum + fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + cor do véu = branco + tipo de anel = pendente,6,0.24322993599212211
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco + tipo de anel = pendente,6,0.24322993599212211
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco + tipo de anel = pendente,6,0.24322993599212211
+manchas (bruises) = sim + fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,7,0.24322993599212211
+manchas (bruises) = sim + fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,7,0.24322993599212211
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + raiz do caule = bulbosa + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,8,0.24322993599212211
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + cor do véu = branco + tipo de anel = pendente,8,0.24322993599212211
+número de anéis = um + cor dos esporos = marrom,2,0.24224519940915806
+classe = comestível + odor = nenhum + espaçamento das lamelas = próximo + tamanho das lamelas = largo + tipo de anel = pendente,5,0.24224519940915806
+manchas (bruises) = não + fixação das lamelas = livre + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,5,0.24224519940915806
+classe = comestível + odor = nenhum + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + cor do véu = branco,6,0.24224519940915806
+fixação das lamelas = livre + formato do caule = afinado + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + habitat = bosques,7,0.24224519940915806
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + habitat = bosques,7,0.24224519940915806
+fixação das lamelas = livre + espaçamento das lamelas = próximo + raiz do caule = bulbosa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,7,0.24224519940915806
+fixação das lamelas = livre + espaçamento das lamelas = próximo + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,7,0.24224519940915806
+manchas (bruises) = sim + fixação das lamelas = livre + formato do caule = afinado + raiz do caule = bulbosa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,8,0.24224519940915806
+manchas (bruises) = sim + fixação das lamelas = livre + formato do caule = afinado + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,8,0.24224519940915806
+formato do caule = alargado + superfície do caule acima do anel = lisa,2,0.24126046282619398
+classe = venenoso + manchas (bruises) = não + fixação das lamelas = livre + tamanho das lamelas = estreito + número de anéis = um,5,0.24126046282619398
+fixação das lamelas = livre + tamanho das lamelas = largo + cor do caule abaixo do anel = branco + cor do véu = branco + tipo de anel = pendente,5,0.24126046282619398
+fixação das lamelas = livre + tamanho das lamelas = largo + cor do caule acima do anel = branco + cor do véu = branco + tipo de anel = pendente,5,0.24126046282619398
+classe = comestível + fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco,5,0.24126046282619398
+fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule abaixo do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco,5,0.24126046282619398
+fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule abaixo do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco,5,0.24126046282619398
+superfície do chapéu = escamosa + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + cor do véu = branco + número de anéis = um,6,0.24126046282619398
+formato do chapéu = convexo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa,3,0.24027572624322993
+fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + tipo de anel = evanescente + cor dos esporos = branco,5,0.24027572624322993
+classe = comestível + odor = nenhum + fixação das lamelas = livre + cor do caule acima do anel = branco + cor do véu = branco,5,0.24027572624322993
+classe = venenoso + manchas (bruises) = não + fixação das lamelas = livre + tamanho das lamelas = estreito + cor do véu = branco + número de anéis = um,6,0.24027572624322993
+fixação das lamelas = livre + tamanho das lamelas = largo + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,6,0.24027572624322993
+classe = comestível + odor = nenhum + espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + tipo de anel = pendente,7,0.24027572624322993
+classe = comestível + manchas (bruises) = sim + odor = nenhum + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco,9,0.24027572624322993
+classe = comestível + formato do chapéu = convexo,2,0.2397833579517479
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco,6,0.2397833579517479
+manchas (bruises) = não + superfície do caule acima do anel = lisa,2,0.23929098966026588
+odor = nenhum + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + tipo de anel = pendente,5,0.23929098966026588
+superfície do chapéu = escamosa + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um,5,0.23830625307730183
+formato do chapéu = convexo + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do véu = branco,5,0.23830625307730183
+classe = comestível + fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco,5,0.23830625307730183
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco + tipo de anel = pendente,6,0.23830625307730183
+classe = comestível + fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco,6,0.23830625307730183
+classe = comestível + fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco,6,0.23830625307730183
+classe = venenoso + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = estreito + cor do véu = branco + número de anéis = um + população = várias,7,0.23830625307730183
+superfície do chapéu = lisa + espaçamento das lamelas = próximo,2,0.2378138847858198
+formato do chapéu = plano + espaçamento das lamelas = próximo + tamanho das lamelas = largo,3,0.2378138847858198
+formato do chapéu = convexo + fixação das lamelas = livre + raiz do caule = bulbosa + cor do véu = branco,4,0.2378138847858198
+formato do chapéu = convexo + manchas (bruises) = não + número de anéis = um,3,0.23732151649433778
+manchas (bruises) = sim + fixação das lamelas = livre + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um + tipo de anel = pendente,6,0.23732151649433778
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do caule abaixo do anel = branco + cor do véu = branco + tipo de anel = pendente,6,0.23732151649433778
+manchas (bruises) = sim + fixação das lamelas = livre + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um + tipo de anel = pendente,6,0.23732151649433778
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do caule acima do anel = branco + cor do véu = branco + tipo de anel = pendente,6,0.23732151649433778
+classe = comestível + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um,6,0.23732151649433778
+odor = nenhum + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,7,0.23732151649433778
+classe = comestível + odor = nenhum + fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,7,0.23732151649433778
+formato do chapéu = convexo + tipo de anel = pendente,2,0.23682914820285575
+cor do chapéu = marrom + espaçamento das lamelas = próximo + número de anéis = um,3,0.2363367799113737
+fixação das lamelas = livre + cor do véu = branco + número de anéis = um + cor dos esporos = marrom,4,0.2363367799113737
+classe = comestível + fixação das lamelas = livre + raiz do caule = bulbosa + cor do véu = branco,4,0.2363367799113737
+superfície do chapéu = escamosa + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um,6,0.2363367799113737
+classe = comestível + odor = nenhum + espaçamento das lamelas = próximo + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + número de anéis = um + tipo de anel = pendente,8,0.2363367799113737
+classe = comestível + odor = nenhum + fixação das lamelas = livre + tamanho das lamelas = largo + formato do caule = afinado + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,9,0.2363367799113737
+formato do chapéu = plano + superfície do caule acima do anel = lisa,2,0.23609059576563268
+manchas (bruises) = não + formato do caule = alargado + número de anéis = um,3,0.23535204332840964
+formato do chapéu = convexo + fixação das lamelas = livre + raiz do caule = bulbosa + cor do véu = branco + número de anéis = um,5,0.23535204332840964
+odor = nenhum + fixação das lamelas = livre + raiz do caule = bulbosa + cor do véu = branco,4,0.2343673067454456
+formato do chapéu = convexo + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + número de anéis = um,4,0.2343673067454456
+fixação das lamelas = livre + cor do véu = branco + número de anéis = um + população = várias + habitat = bosques,5,0.2343673067454456
+classe = comestível + odor = nenhum + fixação das lamelas = livre + cor do caule abaixo do anel = branco + cor do véu = branco,5,0.2343673067454456
+odor = nenhum + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + número de anéis = um,5,0.2343673067454456
+formato do chapéu = convexo + fixação das lamelas = livre + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um,5,0.2343673067454456
+formato do chapéu = convexo + fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco,5,0.2343673067454456
+classe = comestível + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,6,0.2343673067454456
+classe = comestível + fixação das lamelas = livre + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,6,0.2343673067454456
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco,6,0.2343673067454456
+classe = comestível + odor = nenhum + fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,7,0.2343673067454456
+odor = nenhum + fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,7,0.2343673067454456
+classe = comestível + odor = nenhum + fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + cor do véu = branco + tipo de anel = pendente,7,0.2343673067454456
+manchas (bruises) = sim + fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,8,0.2343673067454456
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,9,0.2343673067454456
+classe = venenoso + formato do caule = alargado,2,0.23387493845396357
+classe = comestível + formato do chapéu = convexo + fixação das lamelas = livre + cor do véu = branco,4,0.23387493845396357
+manchas (bruises) = não + superfície do caule abaixo do anel = lisa,2,0.23338257016248154
+superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + população = várias,3,0.23338257016248154
+superfície do chapéu = fibrosa + fixação das lamelas = livre + tamanho das lamelas = largo + cor do véu = branco + número de anéis = um,5,0.23338257016248154
+fixação das lamelas = livre + raiz do caule = bulbosa + cor do véu = branco + número de anéis = um + população = várias,5,0.23338257016248154
+fixação das lamelas = livre + formato do caule = afinado + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + população = várias,6,0.23338257016248154
+fixação das lamelas = livre + formato do caule = afinado + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um + população = várias,6,0.23338257016248154
+fixação das lamelas = livre + espaçamento das lamelas = próximo + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,8,0.23338257016248154
+manchas (bruises) = sim + fixação das lamelas = livre + formato do caule = afinado + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,9,0.23338257016248154
+classe = venenoso + formato do caule = alargado + cor do véu = branco,3,0.2328902018709995
+manchas (bruises) = sim + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco + tipo de anel = pendente,6,0.2323978335795175
+manchas (bruises) = sim + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco + tipo de anel = pendente,6,0.2323978335795175
+formato do chapéu = plano + espaçamento das lamelas = próximo + tamanho das lamelas = largo + cor do véu = branco,4,0.23190546528803546
+classe = venenoso + fixação das lamelas = livre + formato do caule = alargado,3,0.23165928114229445
+classe = comestível + fixação das lamelas = livre + cor do véu = branco + habitat = bosques,4,0.23141309699655344
+formato do chapéu = convexo + fixação das lamelas = livre + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,5,0.23141309699655344
+formato do chapéu = convexo + manchas (bruises) = não + fixação das lamelas = livre + cor do véu = branco + número de anéis = um,5,0.23141309699655344
+classe = comestível + fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule abaixo do anel = lisa + cor do véu = branco,5,0.23141309699655344
+classe = comestível + fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + cor do véu = branco,5,0.23141309699655344
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco,6,0.23141309699655344
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco,6,0.23141309699655344
+fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um + tipo de anel = pendente,6,0.23141309699655344
+fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um + tipo de anel = pendente,6,0.23141309699655344
+manchas (bruises) = não + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = estreito + cor do véu = branco + número de anéis = um + população = várias,7,0.23141309699655344
+formato do chapéu = plano + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + cor do véu = branco,5,0.2311669128508124
+superfície do chapéu = lisa + fixação das lamelas = livre + cor do caule abaixo do anel = branco + cor do véu = branco,4,0.23092072870507138
+superfície do chapéu = lisa + fixação das lamelas = livre + cor do caule acima do anel = branco + cor do véu = branco,4,0.23092072870507138
+formato do chapéu = convexo + fixação das lamelas = livre + cor do véu = branco + tipo de anel = pendente,4,0.23092072870507138
+classe = venenoso + fixação das lamelas = livre + formato do caule = alargado + cor do véu = branco,4,0.23067454455933037
+fixação das lamelas = livre + cor do véu = branco + número de anéis = um + cor dos esporos = preto,4,0.23042836041358936
+fixação das lamelas = livre + formato do caule = alargado + cor do caule acima do anel = branco + cor do véu = branco,4,0.23042836041358936
+fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do caule acima do anel = rosa + cor do véu = branco + número de anéis = um,5,0.23042836041358936
+fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do caule abaixo do anel = rosa + cor do véu = branco + número de anéis = um,5,0.23042836041358936
+classe = comestível + fixação das lamelas = livre + raiz do caule = bulbosa + cor do véu = branco + tipo de anel = pendente,5,0.23042836041358936
+classe = comestível + fixação das lamelas = livre + raiz do caule = bulbosa + cor do véu = branco + número de anéis = um,5,0.23042836041358936
+classe = comestível + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um + habitat = bosques,6,0.23042836041358936
+classe = comestível + odor = nenhum + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + tipo de anel = pendente,6,0.23042836041358936
+classe = venenoso + manchas (bruises) = não + odor = fétido + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + número de anéis = um,7,0.23042836041358936
+classe = comestível + odor = nenhum + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um,7,0.23042836041358936
+classe = venenoso + fixação das lamelas = livre + espaçamento das lamelas = próximo + formato do caule = afinado + cor do véu = branco + número de anéis = um + população = várias,7,0.23042836041358936
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um + tipo de anel = pendente,7,0.23042836041358936
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um + tipo de anel = pendente,7,0.23042836041358936
+fixação das lamelas = livre + espaçamento das lamelas = próximo + formato do caule = afinado + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + habitat = bosques,8,0.23042836041358936
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + formato do caule = afinado + raiz do caule = bulbosa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,10,0.23042836041358936
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + formato do caule = afinado + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,10,0.23042836041358936
+formato do chapéu = plano + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco,4,0.23018217626784834
+classe = comestível + fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco,6,0.22993599212210733
+formato do chapéu = convexo + espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa,3,0.2294436238306253
+odor = nenhum + fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule abaixo do anel = lisa + cor do véu = branco,5,0.2294436238306253
+odor = nenhum + fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + cor do véu = branco,5,0.2294436238306253
+formato do caule = alargado + tipo de anel = pendente,2,0.22845888724766125
+classe = venenoso + fixação das lamelas = livre + raiz do caule = bulbosa + cor do véu = branco,4,0.22845888724766125
+fixação das lamelas = livre + cor do caule acima do anel = branco + cor do véu = branco + população = várias,4,0.22845888724766125
+odor = nenhum + fixação das lamelas = livre + raiz do caule = bulbosa + cor do véu = branco + tipo de anel = pendente,5,0.22845888724766125
+formato do chapéu = convexo + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um,6,0.22845888724766125
+classe = venenoso + manchas (bruises) = não + fixação das lamelas = livre + tamanho das lamelas = estreito + cor do véu = branco + número de anéis = um + população = várias,7,0.22845888724766125
+classe = venenoso + manchas (bruises) = não + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = estreito + cor do véu = branco + número de anéis = um,7,0.22845888724766125
+classe = comestível + manchas (bruises) = sim + fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,8,0.22845888724766125
+classe = comestível + odor = nenhum + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,8,0.22845888724766125
+odor = nenhum + fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco,6,0.22796651895617923
+formato do chapéu = convexo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + número de anéis = um,4,0.2274741506646972
+classe = comestível + fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,6,0.2274741506646972
+classe = comestível + fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um,6,0.2274741506646972
+odor = nenhum + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + raiz do caule = bulbosa + cor do véu = branco + tipo de anel = pendente,7,0.2274741506646972
+superfície do chapéu = escamosa + fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do véu = branco,4,0.22698178237321517
+cor do chapéu = cinza + fixação das lamelas = livre + cor do véu = branco,3,0.22648941408173315
+espaçamento das lamelas = próximo + tamanho das lamelas = largo + população = várias,3,0.22648941408173315
+manchas (bruises) = sim + odor = nenhum + fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,8,0.22648941408173315
+classe = comestível + fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,7,0.2259970457902511
+odor = nenhum + fixação das lamelas = livre + tamanho das lamelas = largo + cor do caule abaixo do anel = branco + cor do véu = branco,5,0.22550467749876907
+odor = nenhum + fixação das lamelas = livre + tamanho das lamelas = largo + cor do caule acima do anel = branco + cor do véu = branco,5,0.22550467749876907
+classe = comestível + fixação das lamelas = livre + raiz do caule = bulbosa + cor do véu = branco + tipo de anel = pendente + habitat = bosques,6,0.22550467749876907
+fixação das lamelas = livre + espaçamento das lamelas = próximo + raiz do caule = bulbosa + cor do véu = branco + tipo de anel = pendente + habitat = bosques,6,0.22550467749876907
+fixação das lamelas = livre + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um + tipo de anel = pendente,6,0.22550467749876907
+odor = nenhum + fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,7,0.22550467749876907
+classe = comestível + odor = nenhum + fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,8,0.22550467749876907
+manchas (bruises) = sim + odor = nenhum + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,10,0.22550467749876907
+manchas (bruises) = não + tamanho das lamelas = largo + formato do caule = alargado,3,0.22501230920728704
+classe = comestível + formato do chapéu = convexo + tamanho das lamelas = largo,3,0.22501230920728704
+superfície do chapéu = escamosa + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa + cor do véu = branco,5,0.22501230920728704
+fixação das lamelas = livre + cor do véu = branco + número de anéis = um + habitat = gramíneas,4,0.22451994091580502
+fixação das lamelas = livre + tamanho das lamelas = estreito + número de anéis = um + cor dos esporos = branco,4,0.22451994091580502
+fixação das lamelas = livre + cor do véu = branco + cor dos esporos = branco + população = várias,4,0.22451994091580502
+classe = comestível + odor = nenhum + fixação das lamelas = livre + raiz do caule = bulbosa + cor do véu = branco,5,0.22451994091580502
+manchas (bruises) = não + fixação das lamelas = livre + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco,5,0.22451994091580502
+fixação das lamelas = livre + tamanho das lamelas = estreito + formato do caule = afinado + cor do véu = branco + número de anéis = um + população = várias,6,0.22451994091580502
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um + tipo de anel = pendente,7,0.22451994091580502
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um + tipo de anel = pendente,7,0.22451994091580502
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,7,0.22451994091580502
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um,7,0.22451994091580502
+fixação das lamelas = livre + espaçamento das lamelas = próximo + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente + habitat = bosques,9,0.22451994091580502
+classe = comestível + odor = nenhum + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,9,0.22451994091580502
+classe = comestível + manchas (bruises) = sim + fixação das lamelas = livre + formato do caule = afinado + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente + habitat = bosques,11,0.22451994091580502
+fixação das lamelas = livre + tamanho das lamelas = estreito + cor do véu = branco + número de anéis = um + cor dos esporos = branco,5,0.22353520433284096
+odor = nenhum + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + habitat = bosques,5,0.22353520433284096
+formato do chapéu = convexo + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa + cor do véu = branco,5,0.22353520433284096
+manchas (bruises) = não + fixação das lamelas = livre + tamanho das lamelas = estreito + número de anéis = um + tipo de anel = evanescente + cor dos esporos = branco,6,0.22353520433284096
+classe = venenoso + cor dos esporos = branco,2,0.22304283604135894
+cor do chapéu = marrom + espaçamento das lamelas = próximo + cor do véu = branco,3,0.22304283604135894
+manchas (bruises) = não + espaçamento das lamelas = próximo + formato do caule = alargado,3,0.22304283604135894
+manchas (bruises) = não + espaçamento das lamelas = próximo + cor do véu = branco + cor dos esporos = branco,4,0.22304283604135894
+formato do chapéu = convexo + número de anéis = um + tipo de anel = pendente,3,0.2225504677498769
+fixação das lamelas = livre + cor do caule acima do anel = branco + cor do véu = branco + tipo de anel = evanescente,4,0.2225504677498769
+superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + número de anéis = um + população = várias,4,0.2225504677498769
+odor = nenhum + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + número de anéis = um + habitat = bosques,6,0.2225504677498769
+fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,6,0.2225504677498769
+fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um,6,0.2225504677498769
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um + tipo de anel = pendente,7,0.2225504677498769
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um + tipo de anel = pendente,7,0.2225504677498769
+manchas (bruises) = não + fixação das lamelas = livre + tamanho das lamelas = estreito + cor do véu = branco + número de anéis = um + tipo de anel = evanescente + cor dos esporos = branco + população = várias,8,0.2225504677498769
+classe = venenoso + manchas (bruises) = não + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = estreito + cor do véu = branco + número de anéis = um + população = várias,8,0.2225504677498769
+cor do chapéu = marrom + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco,4,0.2223042836041359
+classe = venenoso + manchas (bruises) = não + cor dos esporos = branco,3,0.2220580994583949
+classe = venenoso + cor do véu = branco + cor dos esporos = branco,3,0.2220580994583949
+formato do chapéu = plano + superfície do caule acima do anel = lisa + número de anéis = um,3,0.22181191531265387
+formato do chapéu = convexo + superfície do caule acima do anel = lisa + tipo de anel = pendente,3,0.22156573116691286
+manchas (bruises) = não + superfície do caule acima do anel = lisa + número de anéis = um,3,0.22156573116691286
+formato do chapéu = plano + espaçamento das lamelas = próximo + tamanho das lamelas = largo + número de anéis = um,4,0.22156573116691286
+manchas (bruises) = não + fixação das lamelas = livre + superfície do caule acima do anel = sedosa + superfície do caule abaixo do anel = sedosa + cor do véu = branco,5,0.22156573116691286
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + população = várias,5,0.22156573116691286
+formato do chapéu = convexo + fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,6,0.22156573116691286
+fixação das lamelas = livre + espaçamento das lamelas = próximo + formato do caule = afinado + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + população = várias,7,0.22156573116691286
+fixação das lamelas = livre + espaçamento das lamelas = próximo + formato do caule = afinado + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um + população = várias,7,0.22156573116691286
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + formato do caule = afinado + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,11,0.22156573116691286
+formato do chapéu = plano + superfície do caule abaixo do anel = lisa,2,0.22131954702117185
+classe = venenoso + manchas (bruises) = não + espaçamento das lamelas = próximo + cor do véu = branco + cor dos esporos = branco,5,0.22107336287543083
+classe = venenoso + fixação das lamelas = livre + cor dos esporos = branco,3,0.22082717872968982
+manchas (bruises) = não + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + cor dos esporos = branco,5,0.22082717872968982
+superfície do chapéu = escamosa + fixação das lamelas = livre + cor do véu = branco + população = várias,4,0.22058099458394878
+fixação das lamelas = livre + formato do caule = alargado + cor do caule abaixo do anel = branco + cor do véu = branco,4,0.22058099458394878
+classe = venenoso + fixação das lamelas = livre + formato do caule = alargado + número de anéis = um,4,0.22058099458394878
+manchas (bruises) = sim + fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco,5,0.22058099458394878
+manchas (bruises) = sim + fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco,5,0.22058099458394878
+fixação das lamelas = livre + espaçamento das lamelas = próximo + raiz do caule = bulbosa + cor do véu = branco + população = várias,5,0.22058099458394878
+classe = comestível + fixação das lamelas = livre + cor do caule abaixo do anel = branco + cor do véu = branco + tipo de anel = pendente,5,0.22058099458394878
+classe = comestível + fixação das lamelas = livre + cor do caule acima do anel = branco + cor do véu = branco + tipo de anel = pendente,5,0.22058099458394878
+classe = venenoso + espaçamento das lamelas = próximo + formato do caule = alargado + cor do véu = branco,4,0.22008862629246675
+classe = venenoso + manchas (bruises) = não + fixação das lamelas = livre + cor dos esporos = branco,4,0.21984244214672574
+classe = venenoso + fixação das lamelas = livre + cor do véu = branco + cor dos esporos = branco,4,0.21984244214672574
+formato do chapéu = convexo + espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa + número de anéis = um,4,0.21959625800098473
+classe = venenoso + fixação das lamelas = livre + formato do caule = alargado + cor do véu = branco + número de anéis = um,5,0.21959625800098473
+odor = nenhum + fixação das lamelas = livre + raiz do caule = bulbosa + cor do véu = branco + número de anéis = um,5,0.21959625800098473
+classe = venenoso + fixação das lamelas = livre + raiz do caule = bulbosa + cor do véu = branco + número de anéis = um,5,0.21959625800098473
+classe = comestível + odor = nenhum + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + habitat = bosques,6,0.21959625800098473
+classe = comestível + odor = nenhum + fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule abaixo do anel = lisa + cor do véu = branco,6,0.21959625800098473
+classe = comestível + odor = nenhum + fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + cor do véu = branco,6,0.21959625800098473
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco + tipo de anel = pendente,6,0.21959625800098473
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco + tipo de anel = pendente,6,0.21959625800098473
+manchas (bruises) = sim + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um + tipo de anel = pendente,7,0.21959625800098473
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco + tipo de anel = pendente,7,0.21959625800098473
+manchas (bruises) = sim + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um + tipo de anel = pendente,7,0.21959625800098473
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco + tipo de anel = pendente,7,0.21959625800098473
+classe = comestível + formato do chapéu = convexo + fixação das lamelas = livre + tamanho das lamelas = largo + cor do véu = branco,5,0.2191038897095027
+formato do chapéu = plano + fixação das lamelas = livre + raiz do caule = bulbosa + cor do véu = branco,4,0.2188577055637617
+classe = venenoso + manchas (bruises) = não + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + cor dos esporos = branco,6,0.2188577055637617
+superfície do caule acima do anel = lisa + número de anéis = um + cor dos esporos = marrom,3,0.21861152141802068
+superfície do chapéu = lisa + espaçamento das lamelas = próximo + número de anéis = um,3,0.21861152141802068
+fixação das lamelas = livre + cor do caule abaixo do anel = branco + cor do véu = branco + população = várias,4,0.21861152141802068
+classe = venenoso + fixação das lamelas = livre + tamanho das lamelas = estreito + número de anéis = um + cor dos esporos = branco,5,0.21861152141802068
+fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + cor dos esporos = branco + população = várias,5,0.21861152141802068
+classe = comestível + odor = nenhum + fixação das lamelas = livre + raiz do caule = bulbosa + cor do véu = branco + número de anéis = um,6,0.21861152141802068
+fixação das lamelas = livre + formato do caule = afinado + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,6,0.21861152141802068
+classe = comestível + odor = nenhum + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um + habitat = bosques,8,0.21861152141802068
+classe = comestível + odor = nenhum + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + raiz do caule = bulbosa + cor do véu = branco + tipo de anel = pendente,8,0.21861152141802068
+formato do chapéu = convexo + fixação das lamelas = livre + espaçamento das lamelas = próximo + raiz do caule = bulbosa + cor do véu = branco,5,0.21811915312653865
+classe = comestível + odor = nenhum + fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco,7,0.21811915312653865
+classe = venenoso + fixação das lamelas = livre + espaçamento das lamelas = próximo + formato do caule = alargado + cor do véu = branco,5,0.21787296898079764
+classe = comestível + formato do chapéu = convexo + número de anéis = um,3,0.21762678483505662
+fixação das lamelas = livre + formato do caule = alargado + superfície do caule acima do anel = lisa + cor do véu = branco,4,0.21762678483505662
+superfície do chapéu = escamosa + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + população = várias,5,0.21762678483505662
+fixação das lamelas = livre + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um + população = várias,5,0.21762678483505662
+classe = venenoso + fixação das lamelas = livre + tamanho das lamelas = estreito + cor do véu = branco + número de anéis = um + cor dos esporos = branco,6,0.21762678483505662
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + cor do caule abaixo do anel = branco + cor do véu = branco,6,0.21762678483505662
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + cor do caule acima do anel = branco + cor do véu = branco,6,0.21762678483505662
+classe = venenoso + manchas (bruises) = não + fixação das lamelas = livre + tamanho das lamelas = estreito + número de anéis = um + tipo de anel = evanescente + cor dos esporos = branco,7,0.21762678483505662
+manchas (bruises) = não + espaçamento das lamelas = próximo + formato do caule = alargado + número de anéis = um,4,0.21664204825209257
+formato do chapéu = convexo + fixação das lamelas = livre + cor do véu = branco + número de anéis = um + tipo de anel = pendente,5,0.21664204825209257
+fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + número de anéis = um + população = várias + habitat = bosques,6,0.21664204825209257
+odor = nenhum + fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,6,0.21664204825209257
+odor = nenhum + fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um,6,0.21664204825209257
+classe = comestível + odor = nenhum + fixação das lamelas = livre + tamanho das lamelas = largo + cor do caule abaixo do anel = branco + cor do véu = branco,6,0.21664204825209257
+classe = comestível + odor = nenhum + fixação das lamelas = livre + tamanho das lamelas = largo + cor do caule acima do anel = branco + cor do véu = branco,6,0.21664204825209257
+classe = venenoso + manchas (bruises) = não + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = estreito + cor do véu = branco + número de anéis = um + tipo de anel = evanescente + cor dos esporos = branco + população = várias,10,0.21664204825209257
+classe = comestível + manchas (bruises) = sim + odor = nenhum + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,11,0.21664204825209257
+formato do chapéu = plano + manchas (bruises) = não,2,0.21590349581486953
+formato do chapéu = plano + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um,5,0.21590349581486953
+manchas (bruises) = não + superfície do caule abaixo do anel = lisa + número de anéis = um,3,0.21565731166912852
+espaçamento das lamelas = próximo + tamanho das lamelas = largo + número de anéis = um + população = várias,4,0.21565731166912852
+manchas (bruises) = não + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco,4,0.21565731166912852
+formato do chapéu = convexo + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco + tipo de anel = pendente,5,0.21565731166912852
+classe = venenoso + fixação das lamelas = livre + espaçamento das lamelas = próximo + raiz do caule = bulbosa + cor do véu = branco,5,0.21565731166912852
+formato do chapéu = plano + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + cor do véu = branco + número de anéis = um,6,0.21565731166912852
+formato do chapéu = convexo + fixação das lamelas = livre + espaçamento das lamelas = próximo + raiz do caule = bulbosa + cor do véu = branco + número de anéis = um,6,0.21565731166912852
+classe = comestível + odor = nenhum + fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,7,0.21565731166912852
+classe = comestível + odor = nenhum + fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um,7,0.21565731166912852
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,7,0.21565731166912852
+formato do chapéu = plano + fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do véu = branco,4,0.21541112752338748
+superfície do chapéu = escamosa + fixação das lamelas = livre + cor do véu = branco + número de anéis = um + população = várias,5,0.21516494337764647
+odor = nenhum + fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,7,0.21516494337764647
+classe = comestível + número de anéis = um + cor dos esporos = marrom,3,0.21467257508616444
+fixação das lamelas = livre + formato do caule = alargado + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco,5,0.21467257508616444
+fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + raiz do caule = bulbosa + cor do véu = branco + população = várias,6,0.21467257508616444
+fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco + tipo de anel = pendente,6,0.21467257508616444
+classe = comestível + fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule abaixo do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco,6,0.21467257508616444
+classe = comestível + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco,6,0.21467257508616444
+classe = comestível + fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule abaixo do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco,6,0.21467257508616444
+classe = venenoso + superfície do chapéu = escamosa,2,0.21418020679468242
+superfície do chapéu = lisa + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco,4,0.21418020679468242
+espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + população = várias,4,0.21418020679468242
+classe = comestível + odor = nenhum + fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,8,0.21418020679468242
+formato do chapéu = plano + manchas (bruises) = não + número de anéis = um,3,0.2139340226489414
+formato do chapéu = convexo + superfície do caule acima do anel = lisa + número de anéis = um + tipo de anel = pendente,4,0.2136878385032004
+formato do chapéu = convexo + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,6,0.2136878385032004
+fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco + tipo de anel = pendente,6,0.2136878385032004
+classe = comestível + odor = nenhum + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + raiz do caule = bulbosa + cor do véu = branco + tipo de anel = pendente + habitat = bosques,9,0.2136878385032004
+manchas (bruises) = sim + odor = nenhum + fixação das lamelas = livre + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,9,0.2136878385032004
+classe = venenoso + superfície do chapéu = escamosa + cor do véu = branco,3,0.21319547021171836
+cor do chapéu = cinza + fixação das lamelas = livre + tamanho das lamelas = largo + cor do véu = branco,4,0.21270310192023634
+fixação das lamelas = livre + cor do caule abaixo do anel = branco + cor do véu = branco + tipo de anel = evanescente,4,0.21270310192023634
+classe = venenoso + superfície do chapéu = escamosa + espaçamento das lamelas = próximo + cor do véu = branco,4,0.21270310192023634
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um + cor dos esporos = marrom,5,0.21270310192023634
+cor do chapéu = marrom + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + número de anéis = um,5,0.21270310192023634
+superfície do chapéu = escamosa + fixação das lamelas = livre + espaçamento das lamelas = próximo + formato do caule = afinado + cor do véu = branco + número de anéis = um,6,0.21270310192023634
+fixação das lamelas = livre + espaçamento das lamelas = próximo + formato do caule = afinado + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,6,0.21270310192023634
+fixação das lamelas = livre + espaçamento das lamelas = próximo + formato do caule = afinado + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um,6,0.21270310192023634
+classe = venenoso + manchas (bruises) = não + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = sedosa + superfície do caule abaixo do anel = sedosa + cor do véu = branco + número de anéis = um,8,0.21270310192023634
+classe = venenoso + manchas (bruises) = não + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = estreito + cor das lamelas = bege + formato do caule = afinado + cor do véu = branco + número de anéis = um + tipo de anel = evanescente + cor dos esporos = branco + população = várias,12,0.21270310192023634
+classe = comestível + manchas (bruises) = sim + odor = nenhum + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + formato do caule = afinado + raiz do caule = bulbosa + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente + habitat = bosques,14,0.21270310192023634
+superfície do chapéu = escamosa + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + número de anéis = um + população = várias,6,0.2122107336287543
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,7,0.2122107336287543
+classe = venenoso + superfície do chapéu = escamosa + fixação das lamelas = livre,3,0.2119645494830133
+formato do chapéu = plano + fixação das lamelas = livre + raiz do caule = bulbosa + cor do véu = branco + número de anéis = um,5,0.2119645494830133
+formato do caule = alargado + superfície do caule abaixo do anel = lisa,2,0.21171836533727229
+manchas (bruises) = não + fixação das lamelas = livre + formato do caule = alargado + número de anéis = um,4,0.21171836533727229
+classe = comestível + formato do chapéu = convexo + fixação das lamelas = livre + cor do véu = branco + número de anéis = um,5,0.21171836533727229
+manchas (bruises) = sim + fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco,6,0.21171836533727229
+manchas (bruises) = sim + fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco,6,0.21171836533727229
+fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco,6,0.21171836533727229
+fixação das lamelas = livre + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco + habitat = gramíneas,5,0.21122599704579026
+classe = venenoso + superfície do chapéu = escamosa + fixação das lamelas = livre + cor do véu = branco,4,0.21097981290004925
+fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + população = solitária,4,0.21073362875430823
+classe = venenoso + fixação das lamelas = livre + cor do caule acima do anel = branco + cor do véu = branco,4,0.21073362875430823
+manchas (bruises) = não + fixação das lamelas = livre + formato do caule = alargado + cor do véu = branco + número de anéis = um,5,0.21073362875430823
+manchas (bruises) = não + fixação das lamelas = livre + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um + tipo de anel = evanescente,6,0.21073362875430823
+formato do chapéu = plano + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + raiz do caule = bulbosa + cor do véu = branco,6,0.21073362875430823
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + população = várias,6,0.21073362875430823
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco + tipo de anel = pendente,7,0.21073362875430823
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco + tipo de anel = pendente,7,0.21073362875430823
+classe = venenoso + superfície do chapéu = escamosa + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco,5,0.21048744460856722
+superfície do chapéu = lisa + superfície do caule abaixo do anel = lisa,2,0.2102412604628262
+superfície do chapéu = lisa + superfície do caule acima do anel = lisa,2,0.2102412604628262
+classe = venenoso + formato do chapéu = convexo + cor do véu = branco,3,0.2102412604628262
+formato do chapéu = plano + manchas (bruises) = não + cor do véu = branco,3,0.20974889217134415
+formato do chapéu = convexo + superfície do caule abaixo do anel = lisa + tipo de anel = pendente,3,0.20974889217134415
+manchas (bruises) = não + fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do véu = branco,4,0.20974889217134415
+fixação das lamelas = livre + espaçamento das lamelas = próximo + raiz do caule = bulbosa + cor do véu = branco + número de anéis = um + população = várias,6,0.20974889217134415
+classe = venenoso + formato do chapéu = convexo + fixação das lamelas = livre + cor do véu = branco,4,0.20950270802560314
+formato do chapéu = plano + manchas (bruises) = não + fixação das lamelas = livre,3,0.20925652387986213
+formato do chapéu = plano + manchas (bruises) = não + fixação das lamelas = livre + cor do véu = branco,4,0.20901033973412111
+formato do chapéu = convexo + população = várias,2,0.2087641555883801
+formato do caule = alargado + superfície do caule acima do anel = lisa + tipo de anel = pendente,3,0.2087641555883801
+classe = comestível + formato do chapéu = convexo + superfície do caule acima do anel = lisa,3,0.2087641555883801
+classe = comestível + fixação das lamelas = livre + cor do véu = branco + número de anéis = um + cor dos esporos = marrom,5,0.2087641555883801
+fixação das lamelas = livre + tamanho das lamelas = largo + cor do véu = branco + número de anéis = um + habitat = gramíneas,5,0.2087641555883801
+cor do chapéu = marrom + fixação das lamelas = livre + formato do caule = afinado + cor do véu = branco + número de anéis = um,5,0.2087641555883801
+superfície do chapéu = escamosa + fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,5,0.2087641555883801
+manchas (bruises) = sim + fixação das lamelas = livre + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco,5,0.2087641555883801
+classe = venenoso + formato do chapéu = convexo + fixação das lamelas = livre + cor do véu = branco + número de anéis = um,5,0.2087641555883801
+manchas (bruises) = sim + fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco + tipo de anel = pendente,6,0.2087641555883801
+manchas (bruises) = sim + fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco + tipo de anel = pendente,6,0.2087641555883801
+classe = venenoso + espaçamento das lamelas = próximo + tamanho das lamelas = largo + cor do véu = branco,4,0.20827178729689808
+formato do chapéu = plano + manchas (bruises) = não + fixação das lamelas = livre + número de anéis = um,4,0.20802560315115706
+superfície do chapéu = lisa + manchas (bruises) = não,2,0.20777941900541605
+espaçamento das lamelas = próximo + formato do caule = alargado + superfície do caule acima do anel = lisa,3,0.20777941900541605
+formato do chapéu = convexo + número de anéis = um + população = várias,3,0.20777941900541605
+cor do chapéu = cinza + fixação das lamelas = livre + cor do véu = branco + número de anéis = um,4,0.20777941900541605
+formato do chapéu = plano + manchas (bruises) = não + fixação das lamelas = livre + cor do véu = branco + número de anéis = um,5,0.20777941900541605
+fixação das lamelas = livre + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um + população = várias,5,0.20777941900541605
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco,6,0.20777941900541605
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco,6,0.20777941900541605
+formato do chapéu = convexo + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um + tipo de anel = pendente,6,0.20777941900541605
+classe = comestível + fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um,6,0.20777941900541605
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um + tipo de anel = pendente,7,0.20777941900541605
+formato do chapéu = convexo + espaçamento das lamelas = próximo + tipo de anel = pendente,3,0.20728705071393402
+formato do chapéu = convexo + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa,4,0.20728705071393402
+classe = comestível + fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco,6,0.20728705071393402
+formato do chapéu = plano + superfície do caule abaixo do anel = lisa + número de anéis = um,3,0.207040866568193
+superfície do caule abaixo do anel = lisa + número de anéis = um + cor dos esporos = marrom,3,0.206794682422452
+classe = venenoso + fixação das lamelas = livre + cor do caule abaixo do anel = branco + cor do véu = branco,4,0.206794682422452
+fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + número de anéis = um + população = solitária,5,0.206794682422452
+fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco + número de anéis = um + cor dos esporos = preto,5,0.206794682422452
+superfície do chapéu = fibrosa + fixação das lamelas = livre + raiz do caule = bulbosa + cor do véu = branco + número de anéis = um,5,0.206794682422452
+superfície do chapéu = escamosa + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,6,0.206794682422452
+classe = venenoso + fixação das lamelas = livre + espaçamento das lamelas = próximo + formato do caule = alargado + cor do véu = branco + número de anéis = um,6,0.206794682422452
+classe = venenoso + fixação das lamelas = livre + espaçamento das lamelas = próximo + raiz do caule = bulbosa + cor do véu = branco + número de anéis = um,6,0.206794682422452
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um + tipo de anel = pendente,7,0.206794682422452
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um + tipo de anel = pendente,7,0.206794682422452
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um + tipo de anel = pendente,8,0.206794682422452
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um + tipo de anel = pendente,8,0.206794682422452
+formato do chapéu = convexo + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + raiz do caule = bulbosa + cor do véu = branco,6,0.20630231413096997
+classe = venenoso + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + cor do véu = branco,5,0.20605612998522896
+formato do chapéu = convexo + fixação das lamelas = livre + cor do véu = branco + população = várias,4,0.20580994583948795
+superfície do chapéu = fibrosa + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + número de anéis = um,5,0.20580994583948795
+fixação das lamelas = livre + formato do caule = alargado + superfície do caule acima do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco,5,0.20580994583948795
+formato do chapéu = convexo + fixação das lamelas = livre + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco,5,0.20580994583948795
+fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco + tipo de anel = pendente,6,0.20580994583948795
+fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco + tipo de anel = pendente,6,0.20580994583948795
+classe = comestível + fixação das lamelas = livre + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco,6,0.20580994583948795
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + cor do caule abaixo do anel = branco + cor do véu = branco + tipo de anel = pendente,7,0.20580994583948795
+manchas (bruises) = sim + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + cor do caule acima do anel = branco + cor do véu = branco + tipo de anel = pendente,7,0.20580994583948795
+cor do chapéu = marrom + superfície do caule acima do anel = lisa,2,0.20531757754800592
+formato do chapéu = plano + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa,3,0.20531757754800592
+classe = venenoso + superfície do chapéu = escamosa + fixação das lamelas = livre + número de anéis = um,4,0.20531757754800592
+fixação das lamelas = livre + formato do caule = alargado + raiz do caule = bulbosa + cor do véu = branco,4,0.2048252092565239
+fixação das lamelas = livre + formato do caule = alargado + cor do véu = branco + tipo de anel = pendente,4,0.2048252092565239
+formato do chapéu = convexo + espaçamento das lamelas = próximo + número de anéis = um + tipo de anel = pendente,4,0.2048252092565239
+formato do chapéu = convexo + fixação das lamelas = livre + cor do véu = branco + número de anéis = um + população = várias,5,0.2048252092565239
+fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do caule acima do anel = branco + cor do véu = branco + população = várias,5,0.2048252092565239
+classe = comestível + fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,6,0.2048252092565239
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule abaixo do anel = lisa + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco,6,0.2048252092565239
+classe = comestível + fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,7,0.2048252092565239
+classe = comestível + fixação das lamelas = livre + tamanho das lamelas = largo + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,7,0.2048252092565239
+classe = comestível + fixação das lamelas = livre + tamanho das lamelas = largo + superfície do caule acima do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um,7,0.2048252092565239
+classe = venenoso + superfície do chapéu = escamosa + fixação das lamelas = livre + cor do véu = branco + número de anéis = um,5,0.20433284096504184
+formato do chapéu = convexo + tamanho das lamelas = largo + superfície do caule acima do anel = lisa,3,0.2038404726735598
+formato do chapéu = convexo + fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do véu = branco + tipo de anel = pendente,5,0.2038404726735598
+classe = venenoso + superfície do chapéu = escamosa + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + número de anéis = um,6,0.2038404726735598
+classe = venenoso + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + raiz do caule = bulbosa + cor do véu = branco,6,0.2038404726735598
+formato do chapéu = plano + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + raiz do caule = bulbosa + cor do véu = branco + número de anéis = um,7,0.2038404726735598
+formato do chapéu = convexo + fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + raiz do caule = bulbosa + cor do véu = branco + número de anéis = um,7,0.2038404726735598
+fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + raiz do caule = bulbosa + cor do véu = branco + número de anéis = um + população = várias,7,0.2038404726735598
+superfície do chapéu = escamosa + manchas (bruises) = não,2,0.2033481043820778
+espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + número de anéis = um + população = várias,5,0.2033481043820778
+classe = comestível + tamanho das lamelas = largo + número de anéis = um + cor dos esporos = marrom,4,0.20285573609059576
+classe = comestível + formato do chapéu = convexo + tamanho das lamelas = largo + número de anéis = um,4,0.20285573609059576
+classe = comestível + fixação das lamelas = livre + cor do véu = branco + número de anéis = um + cor dos esporos = preto,5,0.20285573609059576
+fixação das lamelas = livre + formato do caule = alargado + superfície do caule acima do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco,5,0.20285573609059576
+classe = comestível + formato do chapéu = convexo + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do véu = branco,5,0.20285573609059576
+manchas (bruises) = sim + fixação das lamelas = livre + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco + tipo de anel = pendente,6,0.20285573609059576
+fixação das lamelas = livre + formato do caule = alargado + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco + tipo de anel = pendente,6,0.20285573609059576
+classe = comestível + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco + tipo de anel = pendente,6,0.20285573609059576
+classe = comestível + fixação das lamelas = livre + superfície do caule acima do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco + tipo de anel = pendente,6,0.20285573609059576
+superfície do chapéu = escamosa + manchas (bruises) = não + cor do véu = branco,3,0.20236336779911374
+formato do chapéu = convexo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + tipo de anel = pendente,4,0.20236336779911374
+fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco + população = várias,6,0.20236336779911374
+formato do chapéu = convexo + formato do caule = alargado,2,0.2018709995076317
+formato do chapéu = convexo + superfície do caule abaixo do anel = lisa + número de anéis = um + tipo de anel = pendente,4,0.2018709995076317
+fixação das lamelas = livre + espaçamento das lamelas = próximo + tamanho das lamelas = largo + cor do véu = branco + população = solitária,5,0.2018709995076317
+fixação das lamelas = livre + tamanho das lamelas = estreito + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um,5,0.2018709995076317
+classe = venenoso + fixação das lamelas = livre + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um,5,0.2018709995076317
+formato do chapéu = plano + população = várias,2,0.20137863121614968
+formato do caule = alargado + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa,3,0.20137863121614968
+manchas (bruises) = não + tamanho das lamelas = largo + formato do caule = alargado + cor do véu = branco,4,0.20137863121614968
+superfície do chapéu = lisa + fixação das lamelas = livre + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco,5,0.20137863121614968
+formato do chapéu = convexo + fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + tipo de anel = pendente,5,0.20137863121614968
+formato do chapéu = convexo + fixação das lamelas = livre + espaçamento das lamelas = próximo + superfície do caule acima do anel = lisa + superfície do caule abaixo do anel = lisa + cor do véu = branco,6,0.20137863121614968
+superfície do chapéu = escamosa + manchas (bruises) = não + fixação das lamelas = livre,3,0.20113244707040867
+formato do chapéu = plano + fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um,5,0.20113244707040867
+fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do véu = branco + número de anéis = um + cor dos esporos = chocolate,5,0.20088626292466766
+fixação das lamelas = livre + superfície do caule abaixo do anel = lisa + cor do véu = branco + número de anéis = um + cor dos esporos = marrom,5,0.20088626292466766
+superfície do chapéu = lisa + fixação das lamelas = livre + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,5,0.20088626292466766
+superfície do chapéu = lisa + fixação das lamelas = livre + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um,5,0.20088626292466766
+fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do caule abaixo do anel = branco + cor do véu = branco + população = várias,5,0.20088626292466766
+fixação das lamelas = livre + tamanho das lamelas = largo + formato do caule = afinado + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,6,0.20088626292466766
+fixação das lamelas = livre + formato do caule = afinado + superfície do caule abaixo do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,6,0.20088626292466766
+fixação das lamelas = livre + formato do caule = afinado + superfície do caule acima do anel = lisa + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um,6,0.20088626292466766
+fixação das lamelas = livre + tamanho das lamelas = largo + formato do caule = afinado + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um,6,0.20088626292466766
+fixação das lamelas = livre + formato do caule = afinado + superfície do caule abaixo do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um,6,0.20088626292466766
+fixação das lamelas = livre + formato do caule = afinado + superfície do caule acima do anel = lisa + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um,6,0.20088626292466766
+manchas (bruises) = não + fixação das lamelas = livre + formato do caule = afinado + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um + tipo de anel = evanescente,7,0.20088626292466766
+manchas (bruises) = não + fixação das lamelas = livre + formato do caule = afinado + cor do caule acima do anel = branco + cor do véu = branco + número de anéis = um + tipo de anel = evanescente,7,0.20088626292466766
+fixação das lamelas = livre + espaçamento das lamelas = próximo + cor do caule acima do anel = branco + cor do caule abaixo do anel = branco + cor do véu = branco + número de anéis = um + tipo de anel = pendente,7,0.20088626292466766
+superfície do chapéu = escamosa + manchas (bruises) = não + fixação das lamelas = livre + cor do véu = branco,4,0.20014771048744462
