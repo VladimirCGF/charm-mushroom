@@ -31,6 +31,9 @@ docker run -p 8501:8501 charm-mushroom      # http://localhost:8501
 docker tag charm-mushroom <usuario>/charm-mushroom:latest
 docker push <usuario>/charm-mushroom:latest
 ```
+Aplicação em nuvem: https://charm-mushroom.onrender.com  
+Docker Hub: https://hub.docker.com/r/vladimircoutinho/charm-mushroom
+
 No Render: *New → Web Service → Existing image* → `docker.io/<usuario>/charm-mushroom:latest`.
 A porta é lida da variável `PORT`.
 
